@@ -473,7 +473,13 @@
     },
     "family:Arionidae": {
       "name": "Arionidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Arionidae",
+        "text": "Familia de gasterópodos terrestres que incluye babosas del género Arion. Tienen cuerpo blando, sin concha externa visible, y el orificio respiratorio se sitúa en la parte anterior del manto.",
+        "contrast": "La coloración y el tamaño varían entre especies. La ausencia de concha externa también aparece en babosas de otras familias.",
+        "source": "https://www.asturnatura.com/familia/arionidae"
+      }
     },
     "family:Aristolochiaceae": {
       "name": "Aristolochiaceae",
@@ -915,7 +921,13 @@
     },
     "family:Calyptraeidae": {
       "name": "Calyptraeidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Calyptraeidae",
+        "text": "Familia de gasterópodos marinos que incluye las crepídulas y los sombrerillos chinos. Sus conchas pueden ser bajas, con forma de copa o de zapatilla.",
+        "contrast": "Muchas especies presentan una lámina o tabique en el interior de la concha; la forma externa varía y puede parecerse a la de otras lapas.",
+        "source": "https://www.fao.org/4/x0169f/x0169f62.pdf"
+      }
     },
     "family:Cambaridae": {
       "name": "Cambaridae",
@@ -1014,7 +1026,13 @@
     },
     "family:Cardiidae": {
       "name": "Cardiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cardiidae",
+        "text": "Familia de bivalvos que incluye berberechos y bucardas. Muchas especies tienen valvas abombadas con costillas que irradian desde el umbo y un pie musculoso.",
+        "contrast": "Las costillas pueden ser lisas o llevar espinas y tubérculos; su número y ornamentación ayudan a distinguir especies.",
+        "source": "https://www.fao.org/4/x0169f/x0169f45.pdf"
+      }
     },
     "family:Cardiolidae": {
       "name": "Cardiolidae",
@@ -3121,7 +3139,13 @@
     },
     "family:Mytilidae": {
       "name": "Mytilidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Mytilidae",
+        "text": "Familia de bivalvos que incluye mejillones y dátiles de mar. Sus conchas suelen ser alargadas y muchas especies producen un biso para fijarse al sustrato.",
+        "contrast": "Los mejillones suelen vivir sujetos a superficies; algunos parientes, como Lithophaga, viven en cavidades excavadas en roca.",
+        "source": "https://www.fao.org/4/x0169f/x0169f50.pdf"
+      }
     },
     "family:Naididae": {
       "name": "Naididae",
@@ -3179,7 +3203,13 @@
     },
     "family:Nephropidae": {
       "name": "Nephropidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Nephropidae",
+        "text": "Familia de crustáceos decápodos que incluye bogavantes y cigalas. Presentan abdomen desarrollado, rostro anterior y tres primeros pares de patas con pinzas.",
+        "contrast": "El primer par suele ser mucho mayor que los demás; la robustez y forma de esas pinzas difieren entre el bogavante y la cigala.",
+        "source": "https://www.fao.org/4/x0169f/x0169f35.pdf"
+      }
     },
     "family:Nepidae": {
       "name": "Nepidae",
@@ -3295,7 +3325,13 @@
     },
     "family:Ommastrephidae": {
       "name": "Ommastrephidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ommastrephidae",
+        "text": "Familia de cefalópodos que incluye calamares de cuerpo musculoso, con ocho brazos y dos tentáculos. Los brazos llevan ventosas y las aletas se sitúan en la parte posterior del manto.",
+        "contrast": "El número y la disposición de las ventosas de la maza tentacular ayudan a distinguir géneros; el tamaño y la coloración varían entre especies.",
+        "source": "https://www.fao.org/4/x0169f/x0169f78.pdf"
+      }
     },
     "family:Onagraceae": {
       "name": "Onagraceae",
@@ -3408,7 +3444,13 @@
     },
     "family:Ostreidae": {
       "name": "Ostreidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ostreidae",
+        "text": "Familia de bivalvos que incluye las ostras verdaderas. Sus valvas suelen ser desiguales y la inferior queda fijada al sustrato.",
+        "contrast": "La forma de la concha puede variar por el crecimiento y la superficie de fijación; no todas las ostras presentan el mismo contorno.",
+        "source": "https://www.fao.org/4/x0169f/x0169f51.pdf"
+      }
     },
     "family:Otididae": {
       "name": "Otididae",
@@ -3452,11 +3494,23 @@
     },
     "family:Palaemonidae": {
       "name": "Palaemonidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Palaemonidae",
+        "text": "Familia de crustáceos decápodos que incluye muchos camarones. Tienen cuerpo alargado, abdomen articulado y un rostro que sobresale de la parte anterior del caparazón.",
+        "contrast": "En muchos palaemónidos las primeras patas llevan pinzas pequeñas; la forma del rostro y el tamaño de las pinzas varían entre géneros.",
+        "source": "https://www.fao.org/4/x0169f/x0169f29.pdf"
+      }
     },
     "family:Palinuridae": {
       "name": "Palinuridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Palinuridae",
+        "text": "Familia de crustáceos decápodos que incluye langostas. Suelen tener caparazón espinoso, antenas largas y abdomen musculoso.",
+        "contrast": "A diferencia de los bogavantes, no presentan un primer par de pinzas grandes; algunas hembras poseen pequeñas pinzas en el último par de patas.",
+        "source": "https://www.fao.org/4/x0169f/x0169f35.pdf"
+      }
     },
     "family:Pandionidae": {
       "name": "Pandionidae",
@@ -3583,6 +3637,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Pectinidae",
+        "text": "Familia de bivalvos que incluye vieiras y zamburiñas. Sus conchas suelen tener contorno en abanico, relieves radiales y expansiones laterales llamadas orejas.",
+        "contrast": "Las valvas pueden diferir en convexidad, color y escultura. Algunas especies nadan cerrándolas rápidamente y otras permanecen fijadas o sobre el fondo.",
+        "source": "https://www.fao.org/4/x0169f/x0169f52.pdf"
       }
     },
     "family:Pediculidae": {
@@ -3767,7 +3827,13 @@
     },
     "family:Pinnidae": {
       "name": "Pinnidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Pinnidae",
+        "text": "Familia de bivalvos que incluye las nacras. Muchas especies tienen una concha grande y alargada, estrecha en un extremo y más ancha en el otro.",
+        "contrast": "A menudo permanecen parcialmente enterradas y se sujetan mediante biso; la forma y la ornamentación de las valvas varían entre especies.",
+        "source": "https://www.fao.org/4/x0169f/x0169f53.pdf"
+      }
     },
     "family:Piperaceae": {
       "name": "Piperaceae",
@@ -4539,7 +4605,13 @@
     },
     "family:Scyllaridae": {
       "name": "Scyllaridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scyllaridae",
+        "text": "Familia de crustáceos decápodos que incluye cigarras de mar. Tienen cuerpo aplanado y antenas cortas y anchas transformadas en placas.",
+        "contrast": "Sus antenas en forma de pala las distinguen de las langostas con antenas largas; el relieve del caparazón varía entre especies.",
+        "source": "https://www.fao.org/4/x0169f/x0169f36.pdf"
+      }
     },
     "family:Scytosiphonaceae": {
       "name": "Scytosiphonaceae",
@@ -4561,7 +4633,13 @@
     },
     "family:Sepiolidae": {
       "name": "Sepiolidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sepiolidae",
+        "text": "Familia de cefalópodos que incluye las sepíolas. Muchas tienen cuerpo corto y redondeado, aletas laterales y una concha interna muy reducida o ausente.",
+        "contrast": "Se diferencian de las sepias por su forma y por no presentar el gran sepión calcificado; sus hábitos y tamaño varían según el grupo.",
+        "source": "https://www.fao.org/4/x0169f/x0169f75.pdf"
+      }
     },
     "family:Serpulidae": {
       "name": "Serpulidae",
@@ -5213,7 +5291,13 @@
     },
     "family:Veneridae": {
       "name": "Veneridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Veneridae",
+        "text": "Familia de bivalvos que incluye numerosas almejas. Su concha suele ser sólida y presenta una charnela con dientes bien desarrollados.",
+        "contrast": "La forma y el relieve de las valvas varían entre especies; pueden presentar líneas concéntricas y, en algunas, costillas radiales.",
+        "source": "https://www.fao.org/4/x0169f/x0169f57.pdf"
+      }
     },
     "family:Verbenaceae": {
       "name": "Verbenaceae",
@@ -5292,7 +5376,13 @@
     },
     "family:Xanthidae": {
       "name": "Xanthidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Xanthidae",
+        "text": "Familia de cangrejos marinos generalmente de cuerpo compacto y caparazón más ancho que largo. Presentan cinco pares de patas, el primero terminado en pinzas.",
+        "contrast": "La forma del borde del caparazón y de las pinzas varía entre géneros; el aspecto robusto no identifica por sí solo a la familia.",
+        "source": "https://www.fao.org/4/x0169f/x0169f42.pdf"
+      }
     },
     "family:Xiphiidae": {
       "name": "Xiphiidae",
