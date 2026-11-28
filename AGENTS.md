@@ -28,7 +28,7 @@ Al escribir o modificar código, incluidos scripts y pruebas, aplicar los princi
 | Sincronización | `docs/areas/sincronizacion.md` |
 | Integración y publicación | `docs/areas/publicacion.md` |
 
-Para crear o completar fichas, seguir también `docs/areas/lotes-fichas.md` y avanzar en lotes amplios cuando las fuentes lo permitan.
+Para crear o completar fichas, seguir también `docs/areas/lotes-fichas.md` y procurar lotes de 20 a 30 por interacción cuando las fuentes permitan verificar cada caso.
 Para cotejar los PDF de PRECEGE, consultar además `docs/areas/cotejo-precege.md` y reutilizar el inventario compartido. Sus resultados automáticos no son un cotejo exhaustivo ni un recuento definitivo.
 
 ## Una tarea por chat y PR

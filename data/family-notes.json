@@ -136,7 +136,13 @@
     },
     "family:Alaudidae": {
       "name": "Alaudidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Alaudidae",
+        "text": "Familia de paseriformes de espacios abiertos que incluye alondras y cogujadas. Muchas especies tienen plumaje pardo discreto y patas adaptadas a caminar por el suelo.",
+        "contrast": "Algunas lucen una cresta y muchas tienen una uña posterior larga; la forma y longitud de esta varían entre especies.",
+        "source": "https://animaldiversity.org/accounts/Alaudidae/"
+      }
     },
     "family:Alcaligenaceae": {
       "name": "Alcaligenaceae",
@@ -144,7 +150,13 @@
     },
     "family:Alcedinidae": {
       "name": "Alcedinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Alcedinidae",
+        "text": "Familia de martines pescadores, aves generalmente compactas, con cabeza grande, patas cortas y pico largo y robusto. Muchas presentan plumajes de colores vivos.",
+        "contrast": "No todos pescan: hay especies forestales que capturan insectos y otras presas terrestres; la forma del pico varía con la alimentación.",
+        "source": "https://animaldiversity.org/accounts/Alcedinidae/"
+      }
     },
     "family:Alcidae": {
       "name": "Alcidae",
@@ -400,7 +412,13 @@
     },
     "family:Apodidae": {
       "name": "Apodidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Apodidae",
+        "text": "Familia de vencejos, aves de vuelo rápido con alas largas y estrechas que capturan insectos en el aire. Sus patas son muy cortas y tienen garras para sujetarse.",
+        "contrast": "Se parecen en vuelo a las golondrinas, pero pertenecen a otra familia y suelen descansar aferrados a superficies verticales.",
+        "source": "https://animaldiversity.org/accounts/Apodidae/"
+      }
     },
     "family:Aporrhaidae": {
       "name": "Aporrhaidae",
@@ -462,7 +480,13 @@
     },
     "family:Ardeidae": {
       "name": "Ardeidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ardeidae",
+        "text": "Familia de garzas, garcetas y avetoros, aves zancudas de pico y cuello alargados. Muchas capturan peces y otros animales en aguas someras.",
+        "contrast": "En vuelo las garzas recogen el cuello; las cigüeñas suelen llevarlo extendido.",
+        "source": "https://www.asturnatura.com/orden/ciconiiformes"
+      }
     },
     "family:Arecaceae": {
       "name": "Arecaceae",
@@ -1308,7 +1332,13 @@
     },
     "family:Ciconiidae": {
       "name": "Ciconiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ciconiidae",
+        "text": "Familia de cigüeñas y marabúes, aves de patas y cuello largos y pico desarrollado. Frecuentan ambientes diversos, incluidos humedales y espacios abiertos.",
+        "contrast": "En vuelo las cigüeñas suelen llevar el cuello extendido, mientras las garzas suelen recogerlo.",
+        "source": "https://www.asturnatura.com/orden/ciconiiformes"
+      }
     },
     "family:Cidaridae": {
       "name": "Cidaridae",
@@ -1519,7 +1549,13 @@
     },
     "family:Corvidae": {
       "name": "Corvidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Corvidae",
+        "text": "Familia de paseriformes que incluye cuervos, urracas, arrendajos y chovas. Suelen tener patas robustas, pico fuerte y una alimentación variada.",
+        "contrast": "El plumaje no siempre es negro: varios arrendajos y urracas muestran colores contrastados; la forma del pico también varía.",
+        "source": "https://www.asturnatura.com/familia/corvidae"
+      }
     },
     "family:Corynebacteriaceae": {
       "name": "Corynebacteriaceae",
@@ -1919,7 +1955,13 @@
     },
     "family:Emberizidae": {
       "name": "Emberizidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Emberizidae",
+        "text": "Familia de paseriformes que incluye escribanos, por lo común pequeños y con pico cónico. Muchas especies consumen semillas y presentan tonos pardos o grises.",
+        "contrast": "El plumaje y la intensidad de las marcas varían entre especies y sexos; no todos los escribanos tienen el mismo patrón.",
+        "source": "https://animaldiversity.org/accounts/Emberizidae/"
+      }
     },
     "family:Empusidae": {
       "name": "Empusidae",
@@ -2192,7 +2234,13 @@
     },
     "family:Fringillidae": {
       "name": "Fringillidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Fringillidae",
+        "text": "Familia de paseriformes que incluye pinzones, jilgueros, verderones y piquituertos. Muchos tienen picos fuertes y consumen semillas.",
+        "contrast": "La forma del pico varía: los piquituertos presentan mandíbulas cruzadas, a diferencia de otros fringílidos de pico cónico.",
+        "source": "https://www.asturnatura.com/naturaleza/guias/aves/fringilidos/"
+      }
     },
     "family:Fucaceae": {
       "name": "Fucaceae",
@@ -2542,7 +2590,13 @@
     },
     "family:Hirundinidae": {
       "name": "Hirundinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Hirundinidae",
+        "text": "Familia de golondrinas y aviones, paseriformes de alas largas y boca ancha que capturan insectos mientras vuelan. Muchas especies son migradoras.",
+        "contrast": "Algunas construyen nidos con barro y otras excavan túneles en taludes; la cola suele ser ahorquillada, con variaciones entre especies.",
+        "source": "https://www.asturnatura.com/familia/hirundinidae"
+      }
     },
     "family:Holothuriidae": {
       "name": "Holothuriidae",
@@ -2596,7 +2650,13 @@
     },
     "family:Hylidae": {
       "name": "Hylidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Hylidae",
+        "text": "Familia de ranas que incluye numerosas especies trepadoras con discos adhesivos en los dedos. Sus modos de vida son variados y también hay formas terrestres o acuáticas.",
+        "contrast": "Los discos facilitan la adhesión en muchas especies arborícolas, pero no todos los miembros de la familia tienen los mismos hábitos.",
+        "source": "https://animaldiversity.org/accounts/Hylidae/"
+      }
     },
     "family:Hymenogastraceae": {
       "name": "Hymenogastraceae",
@@ -2771,11 +2831,23 @@
     },
     "family:Laridae": {
       "name": "Laridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Laridae",
+        "text": "Familia de aves acuáticas que incluye gaviotas, charranes y rayadores. Se observan en medios marinos y también en aguas continentales.",
+        "contrast": "Las gaviotas suelen tener aspecto más robusto; muchos charranes poseen alas estrechas y cola ahorquillada.",
+        "source": "https://www.asturnatura.com/naturaleza/guias/aves/charranes-pagazas/"
+      }
     },
     "family:Lasiocampidae": {
       "name": "Lasiocampidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Lasiocampidae",
+        "text": "Familia de polillas de cuerpo y patas frecuentemente peludos. Sus orugas se alimentan de hojas y algunas construyen refugios de seda en la vegetación.",
+        "contrast": "Los adultos suelen presentar antenas bipectinadas y, en la clave consultada, las alas posteriores carecen de frenillo.",
+        "source": "https://genent.cals.ncsu.edu/kwik-key-lepidoptera30/"
+      }
     },
     "family:Latimeriidae": {
       "name": "Latimeriidae",
@@ -3234,7 +3306,13 @@
     },
     "family:Motacillidae": {
       "name": "Motacillidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Motacillidae",
+        "text": "Familia de paseriformes que comprende bisbitas y lavanderas. Son aves esbeltas, de pico fino y cola relativamente larga, que suelen buscar insectos en el suelo.",
+        "contrast": "Las lavanderas suelen mover la cola y muestran patrones contrastados; muchos bisbitas presentan tonos pardos y pecho listado.",
+        "source": "https://animaldiversity.org/accounts/Motacillidae/"
+      }
     },
     "family:Mucoraceae": {
       "name": "Mucoraceae",
@@ -3335,7 +3413,13 @@
     },
     "family:Myrmeleontidae": {
       "name": "Myrmeleontidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Myrmeleontidae",
+        "text": "Familia de neurópteros conocidos como hormigas león. Los adultos tienen cuerpo esbelto, alas membranosas y antenas terminadas en maza.",
+        "contrast": "Algunas larvas excavan trampas en arena para capturar presas; otras formas no deben identificarse solo por ese comportamiento.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/megaloptera/family-myrmeleontidae/"
+      }
     },
     "family:Myrtaceae": {
       "name": "Myrtaceae",
@@ -3824,7 +3908,13 @@
     },
     "family:Passeridae": {
       "name": "Passeridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Passeridae",
+        "text": "Familia de paseriformes que incluye gorriones del Viejo Mundo y afines. Muchas especies son pequeñas y robustas, con pico corto y fuerte para aprovechar semillas.",
+        "contrast": "Su aspecto puede recordar al de otros granívoros de pico cónico; el plumaje y el canto ayudan a diferenciar especies.",
+        "source": "https://animaldiversity.org/accounts/Passeridae/"
+      }
     },
     "family:Passifloraceae": {
       "name": "Passifloraceae",
@@ -4026,7 +4116,13 @@
     },
     "family:Picidae": {
       "name": "Picidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Picidae",
+        "text": "Familia de aves que incluye picos y pájaros carpinteros. Muchas especies trepan por troncos y utilizan el pico para buscar alimento o excavar cavidades.",
+        "contrast": "En muchos carpinteros las plumas rígidas de la cola ayudan a apoyarse al trepar; no todos los miembros de la familia tienen hábitos idénticos.",
+        "source": "https://www.asturnatura.com/familia/picidae"
+      }
     },
     "family:Pieridae": {
       "name": "Pieridae",
@@ -4086,6 +4182,12 @@
           }
         ],
         "reviewedAt": "2026-10-26"
+      },
+      "guide": {
+        "name": "Pipidae",
+        "text": "Familia de ranas acuáticas con pies palmeados y sistema de línea lateral. Los adultos carecen de lengua y presentan adaptaciones para percibir sonidos bajo el agua.",
+        "contrast": "En Pipa los huevos se desarrollan en la piel dorsal de la hembra; otros géneros los depositan en el agua.",
+        "source": "https://animaldiversity.org/accounts/Pipidae/"
       }
     },
     "family:Pisauridae": {
@@ -5287,7 +5389,13 @@
     },
     "family:Testudinidae": {
       "name": "Testudinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Testudinidae",
+        "text": "Familia de tortugas terrestres con patas robustas, pies cortos sin membranas y caparazón generalmente abombado. La mayoría consume principalmente plantas.",
+        "contrast": "Frente a las tortugas marinas, tienen extremidades adaptadas a desplazarse por tierra en vez de aletas para nadar.",
+        "source": "https://animaldiversity.org/accounts/Testudinidae/"
+      }
     },
     "family:Tethyidae": {
       "name": "Tethyidae",
@@ -5357,7 +5465,13 @@
     },
     "family:Threskiornithidae": {
       "name": "Threskiornithidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Threskiornithidae",
+        "text": "Familia de aves zancudas que incluye ibis y espátulas. Tienen patas largas y buscan alimento en zonas húmedas o en suelos blandos.",
+        "contrast": "El pico es largo y curvado en muchos ibis, mientras que en las espátulas se ensancha hacia el extremo.",
+        "source": "https://www.asturnatura.com/orden/ciconiiformes"
+      }
     },
     "family:Thymelaeaceae": {
       "name": "Thymelaeaceae",
@@ -5539,7 +5653,13 @@
     },
     "family:Tytonidae": {
       "name": "Tytonidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tytonidae",
+        "text": "Familia de rapaces nocturnas que incluye lechuzas y afines. Presentan disco facial acorazonado, patas relativamente largas y garras desarrolladas.",
+        "contrast": "Su disco facial suele diferir del más redondeado de muchos búhos de la familia Strigidae.",
+        "source": "https://animaldiversity.org/accounts/Tytonidae/"
+      }
     },
     "family:Ulmaceae": {
       "name": "Ulmaceae",
