@@ -104,6 +104,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Agaricaceae",
+        "text": "Familia que reúne champiñones, parasoles y también formas cerradas como algunos pedos de lobo. Muchas especies son descomponedoras de restos vegetales.",
+        "contrast": "Unas forman sombrero y láminas; otras mantienen la masa fértil encerrada hasta la rotura del cuerpo fructífero.",
+        "source": "https://www.asturnatura.com/familia/agaricaceae"
       }
     },
     "family:Agelenidae": {
@@ -200,7 +206,13 @@
     },
     "family:Amanitaceae": {
       "name": "Amanitaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Amanitaceae",
+        "text": "Familia de hongos que incluye Amanita y Limacella. Muchas especies forman setas con sombrero, láminas y pie central, aunque también existen formas con esporas retenidas en el interior.",
+        "contrast": "En las formas con láminas, la trama de estas es bilateral; en el pie aparecen células redondeadas dispuestas en cadenas, visibles al microscopio.",
+        "source": "https://www.asturnatura.com/familia/amanitaceae"
+      }
     },
     "family:Amaranthaceae": {
       "name": "Amaranthaceae",
@@ -797,7 +809,13 @@
     },
     "family:Boletaceae": {
       "name": "Boletaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Boletaceae",
+        "text": "Familia de hongos que incluye numerosos boletos. En muchos, la superficie fértil de la parte inferior del sombrero está formada por tubos que se abren mediante poros.",
+        "contrast": "Los poros pueden alargarse y recordar láminas; la forma de la superficie fértil por sí sola no identifica todas las especies.",
+        "source": "https://www.asturnatura.com/familia/boletaceae"
+      }
     },
     "family:Bombycidae": {
       "name": "Bombycidae",
@@ -2224,6 +2242,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Geastraceae",
+        "text": "Familia de hongos que incluye las estrellas de tierra. En Geastrum la envoltura externa se abre en brazos y deja expuesta una bolsa que contiene las esporas.",
+        "contrast": "En Geastrum las esporas salen por una abertura situada en la parte superior de la bolsa; la forma de esa abertura ayuda a distinguir especies.",
+        "source": "https://www.asturnatura.com/genero/geastrum"
       }
     },
     "family:Gekkonidae": {
@@ -2476,7 +2500,13 @@
     },
     "family:Helvellaceae": {
       "name": "Helvellaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Helvellaceae",
+        "text": "Familia de hongos ascomicetos que incluye el género Helvella. Sus fructificaciones pueden tener formas de copa o de silla de montar, a menudo sostenidas por un pie.",
+        "contrast": "La forma externa varía entre especies: algunas Helvella tienen una copa y otras presentan lóbulos semejantes a una silla.",
+        "source": "https://www.asturnatura.com/orden/pezizales"
+      }
     },
     "family:Hexabranchidae": {
       "name": "Hexabranchidae",
@@ -3194,7 +3224,13 @@
     },
     "family:Morchellaceae": {
       "name": "Morchellaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Morchellaceae",
+        "text": "Familia de ascomicetos que incluye colmenillas y verpas. Sus fructificaciones varían desde cabezas con alvéolos hasta formas en disco o copa.",
+        "contrast": "Las colmenillas de Morchella muestran una cabeza alveolada; Disciotis presenta una fructificación discoidal o cupuliforme.",
+        "source": "https://www.asturnatura.com/familia/morchellaceae"
+      }
     },
     "family:Motacillidae": {
       "name": "Motacillidae",
@@ -3918,7 +3954,13 @@
     },
     "family:Phallaceae": {
       "name": "Phallaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Phallaceae",
+        "text": "Familia de hongos cuyas fructificaciones pasan por una fase inicial semejante a un huevo. Al madurar emerge una estructura que expone la masa fértil.",
+        "contrast": "En muchas especies la masa fértil produce un olor intenso que atrae insectos, los cuales contribuyen a dispersar las esporas.",
+        "source": "https://www.asturnatura.com/familia/phallaceae"
+      }
     },
     "family:Pharidae": {
       "name": "Pharidae",
@@ -4582,7 +4624,13 @@
     },
     "family:Russulaceae": {
       "name": "Russulaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Russulaceae",
+        "text": "Familia que incluye rúsulas y lactarios. En estos géneros, la carne se rompe con facilidad por la presencia de células redondeadas en su tejido.",
+        "contrast": "Los lactarios segregan látex al cortarlos, mientras que las rúsulas no presentan ese rasgo.",
+        "source": "https://www.asturnatura.com/familia/russulaceae"
+      }
     },
     "family:Rutaceae": {
       "name": "Rutaceae",
