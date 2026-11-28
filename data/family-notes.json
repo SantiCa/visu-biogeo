@@ -238,7 +238,7 @@
       "guide": {
         "name": "Amaranthaceae",
         "text": "Familia diversa de hierbas y arbustos que incluye amaranto, acelga y salado. Muchas especies tienen flores pequeñas y poco llamativas agrupadas en inflorescencias.",
-        "contrast": "La clasificación amplia incluye los antiguos quenopodios: algunas especies viven en suelos salinos o tienen hojas carnosas, pero no todas comparten esos rasgos.",
+        "contrast": "La clasificación amplia incluye las plantas tradicionalmente clasificadas en Chenopodiaceae: algunas especies viven en suelos salinos o tienen hojas carnosas, pero no todas comparten esos rasgos.",
         "source": "https://www.mobot.org/MOBOT/research/APweb/orders/caryophyllalesweb.htm"
       }
     },
@@ -466,7 +466,13 @@
     },
     "family:Araucariaceae": {
       "name": "Araucariaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Araucariaceae",
+        "text": "Coníferas resinosas con follaje persistente. Sus hojas varían desde escamas puntiagudas hasta láminas anchas y aplanadas.",
+        "contrast": "Los conos femeninos suelen crecer erguidos y pueden ser muy pesados. Conviene observarlos junto con las hojas, cuya forma puede cambiar dentro del mismo árbol.",
+        "source": "https://www.asturnatura.com/familia/araucariaceae"
+      }
     },
     "family:Arbaciidae": {
       "name": "Arbaciidae",
@@ -645,7 +651,7 @@
       "guide": {
         "name": "Asteraceae",
         "text": "Plantas con flores pequeñas reunidas en capítulos, rodeados por brácteas que forman el involucro.",
-        "contrast": "Un capítulo reúne varias flores. Puede contener flores de formas distintas y su fruto es una cipsela.",
+        "contrast": "En muchos capítulos, las flores del borde tienen una lengüeta y las centrales son tubulares. Cada flor fértil puede formar su propio fruto, llamado cipsela.",
         "source": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.19590"
       }
     },
@@ -1664,6 +1670,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Cupressaceae",
+        "text": "Coníferas que comprenden cipreses, enebros y secuoyas. En cipreses y enebros las hojas suelen disponerse por pares opuestos o en verticilos.",
+        "contrast": "Los conos del ciprés tienen escamas leñosas. En el enebro las escamas se vuelven carnosas y forman el gálbulo.",
+        "source": "https://www.asturnatura.com/familia/cupressaceae"
       }
     },
     "family:Curculionidae": {
@@ -1697,7 +1709,13 @@
     },
     "family:Cycadaceae": {
       "name": "Cycadaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cycadaceae",
+        "text": "Gimnospermas del género Cycas con una corona de hojas pinnadas. Cada folíolo presenta un nervio central sin ramificar.",
+        "contrast": "En el pie femenino, las hojas fértiles llevan óvulos en sus márgenes y forman un conjunto laxo alrededor del ápice.",
+        "source": "https://www.nzplants.auckland.ac.nz/en/about/seed-plants-non-flowering/introduced-groups/cycads.html"
+      }
     },
     "family:Cyclolitidae": {
       "name": "Cyclolitidae",
@@ -1739,7 +1757,13 @@
     },
     "family:Cytinaceae": {
       "name": "Cytinaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cytinaceae",
+        "text": "Plantas parásitas que viven dentro de los tejidos de su hospedador durante gran parte de su ciclo. Al florecer, emergen brotes con hojas reducidas a escamas.",
+        "contrast": "La parte visible puede consistir casi por completo en flores. Los frutos carnosos contienen muchas semillas pequeñas.",
+        "source": "https://www.mobot.org/MOBOT/research/APweb/orders/malvalesweb.htm"
+      }
     },
     "family:Dacrymycetaceae": {
       "name": "Dacrymycetaceae",
@@ -1778,7 +1802,13 @@
     },
     "family:Davalliaceae": {
       "name": "Davalliaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Davalliaceae",
+        "text": "Helechos con rizomas rastreros cubiertos de escamas, que a menudo crecen sobre árboles o rocas. Las frondes nacen a intervalos a lo largo del rizoma.",
+        "contrast": "Los soros se sitúan cerca del margen de los segmentos de la fronde. Su cubierta protectora puede formar una pequeña copa abierta hacia el borde.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Deinotheriidae": {
       "name": "Deinotheriidae",
@@ -1874,7 +1904,13 @@
     },
     "family:Drosophyllaceae": {
       "name": "Drosophyllaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Drosophyllaceae",
+        "text": "Familia representada por Drosophyllum lusitanicum, planta carnívora de base leñosa y hojas largas y estrechas con glándulas pegajosas.",
+        "contrast": "Las glándulas se alinean a lo largo de la hoja. La presa queda adherida a sus secreciones y la hoja joven se enrolla hacia fuera.",
+        "source": "https://www.mobot.org/MOBOT/Research/APweb/orders/caryophyllalesweb.htm"
+      }
     },
     "family:Dryopteridaceae": {
       "name": "Dryopteridaceae",
@@ -1937,7 +1973,13 @@
     },
     "family:Elaeagnaceae": {
       "name": "Elaeagnaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Elaeagnaceae",
+        "text": "Árboles y arbustos como Elaeagnus e Hippophae. Las hojas suelen llevar escamas diminutas que les dan reflejos plateados o pardos.",
+        "contrast": "Con lupa se observa que ese brillo procede de la cubierta de escamas, especialmente densa en el envés de muchas especies.",
+        "source": "https://www.mobot.org/mobot/research/apweb/orders/rosalesweb.htm"
+      }
     },
     "family:Elateridae": {
       "name": "Elateridae",
@@ -2035,6 +2077,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Ephedraceae",
+        "text": "Gimnospermas arbustivas del género Ephedra, con hojas opuestas o verticiladas y órganos reproductores agrupados en pequeños conos.",
+        "contrast": "En muchas especies las brácteas del cono femenino se vuelven carnosas al madurar y rodean las semillas.",
+        "source": "https://www.asturnatura.com/familia/ephedraceae"
       }
     },
     "family:Ephemeridae": {
@@ -2364,7 +2412,7 @@
       "rank": "family",
       "guide": {
         "name": "Geraniaceae",
-        "text": "Familia que incluye geranios y alfilerillos, con hojas frecuentemente lobuladas o divididas y flores de cinco piezas. El fruto suele tener un pico alargado y separarse en unidades de dispersión.",
+        "text": "Familia que incluye geranios y alfilerillos, con hojas frecuentemente lobuladas o divididas y flores generalmente con cinco sépalos y cinco pétalos. El fruto suele tener un pico alargado y separarse en unidades de dispersión.",
         "contrast": "El pico del fruto ayuda a reconocer muchos de sus géneros; la forma de las hojas y la simetría de las flores varían dentro de la familia.",
         "source": "https://www.mobot.org/MOBOT/research/APweb/orders/geranialesweb.htm"
       }
@@ -2399,7 +2447,13 @@
     },
     "family:Ginkgoaceae": {
       "name": "Ginkgoaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ginkgoaceae",
+        "text": "Ginkgo biloba, único representante vivo de la familia, es un árbol caducifolio con hojas en abanico que nacen también sobre brotes cortos.",
+        "contrast": "El borde de la hoja puede presentar una escotadura central más o menos profunda. Las venas se bifurcan repetidamente desde la base de la lámina.",
+        "source": "https://www.mobot.org/MOBOT/research/aPweb/orders/ginkgoales.html"
+      }
     },
     "family:Glaucidae": {
       "name": "Glaucidae",
@@ -2647,9 +2701,9 @@
       "rank": "family",
       "guide": {
         "name": "Hominidae",
-        "text": "Familia de primates que incluye a los humanos, chimpancés, gorilas y orangutanes, junto con formas fósiles.",
-        "contrast": "Comparar cráneo, dentición y esqueleto. Los rasgos concretos varían entre sus linajes.",
-        "source": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"
+        "text": "Familia de primates que incluye a humanos, chimpancés, bonobos, gorilas y orangutanes. Sus miembros actuales son de cuerpo robusto y carecen de cola.",
+        "contrast": "El dedo gordo del pie es oponible en los grandes simios actuales, salvo en los humanos, en quienes se alinea con los otros dedos.",
+        "source": "https://animaldiversity.org/accounts/Hominidae/"
       }
     },
     "family:Hormathiidae": {
@@ -3242,7 +3296,13 @@
     },
     "family:Marsileaceae": {
       "name": "Marsileaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Marsileaceae",
+        "text": "Helechos de medios acuáticos o encharcados que producen dos tipos de esporas. Sus esporangios se agrupan dentro de estructuras resistentes llamadas esporocarpos.",
+        "contrast": "En Marsilea la hoja suele dividirse en cuatro folíolos que recuerdan a un trébol. En Pilularia las hojas son estrechas y carecen de esos folíolos.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Meandrinidae": {
       "name": "Meandrinidae",
@@ -4213,6 +4273,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Pinaceae",
+        "text": "Coníferas resinosas de hojas aciculares. Las acículas pueden insertarse por separado o en grupos sobre brotes cortos.",
+        "contrast": "En la piña, cada escama fértil lleva dos óvulos en la cara que mira al eje y tiene una bráctea en su base.",
+        "source": "https://www.asturnatura.com/familia/pinaceae"
       }
     },
     "family:Pinnidae": {
@@ -4553,7 +4619,13 @@
     },
     "family:Psilotaceae": {
       "name": "Psilotaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Psilotaceae",
+        "text": "Helechos que incluyen Psilotum y Tmesipteris. Carecen de raíces verdaderas y sus esporangios aparecen unidos en estructuras llamadas sinangios.",
+        "contrast": "En Psilotum el sinangio suele tener tres compartimentos. En Tmesipteris tiene dos y se sitúa junto a una hoja fértil bifurcada.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Psychrolutidae": {
       "name": "Psychrolutidae",
@@ -4875,11 +4947,23 @@
     },
     "family:Salviniaceae": {
       "name": "Salviniaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Salviniaceae",
+        "text": "Helechos flotantes que incluyen Azolla y Salvinia. Producen microsporas y megasporas en estructuras reproductoras especializadas.",
+        "contrast": "En Salvinia, dos hojas de cada verticilo flotan y una tercera, muy dividida, cuelga bajo el agua y parece una raíz.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Santalaceae": {
       "name": "Santalaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Santalaceae",
+        "text": "Familia que incluye los sándalos y numerosas plantas hemiparásitas. Estas forman conexiones con el hospedador y conservan tejido fotosintético.",
+        "contrast": "En Santalum la conexión se establece a través de las raíces. La planta puede tener aspecto de árbol independiente aunque obtenga recursos de otra planta.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/santalalesweb2.htm"
+      }
     },
     "family:Sapindaceae": {
       "name": "Sapindaceae",
@@ -4940,7 +5024,7 @@
       "rank": "family",
       "guide": {
         "name": "Saxifragaceae",
-        "text": "Familia principalmente herbácea que incluye las saxífragas. Sus flores tienen habitualmente cinco piezas y diez estambres, y el gineceo suele estar formado por dos carpelos.",
+        "text": "Familia principalmente herbácea que incluye las saxífragas. Sus flores tienen habitualmente cinco sépalos, cinco pétalos y diez estambres, y el gineceo suele estar formado por dos carpelos.",
         "contrast": "El ovario puede variar de súpero a ínfero; muchas saxífragas forman rosetas, pero esa forma de crecimiento no es exclusiva de la familia.",
         "source": "https://www.mobot.org/MOBOT/research/APweb/orders/saxifragalesweb.htm"
       }
@@ -5069,7 +5153,13 @@
     },
     "family:Selaginellaceae": {
       "name": "Selaginellaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Selaginellaceae",
+        "text": "Licófitas de tallos ramificados y hojas pequeñas, cada una con un solo nervio. Los esporangios se asocian a hojas fértiles, generalmente agrupadas en estróbilos.",
+        "contrast": "Producen dos clases de esporas de distinto tamaño. Esto permite separarlas de los licopodios que producen una sola clase.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Sepiidae": {
       "name": "Sepiidae",
@@ -5111,7 +5201,13 @@
     },
     "family:Simaroubaceae": {
       "name": "Simaroubaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Simaroubaceae",
+        "text": "Árboles y arbustos entre los que se encuentra el ailanto. Son frecuentes las hojas pinnadas y las flores pequeñas reunidas en grupos ramificados.",
+        "contrast": "En Ailanthus se forman frutos alados. En otros géneros de la familia los frutos son carnosos.",
+        "source": "https://www.mobot.org/mobot/research/apweb/orders/sapindalesweb.htm"
+      }
     },
     "family:Siphoniidae": {
       "name": "Siphoniidae",
@@ -5131,7 +5227,13 @@
     },
     "family:Smilacaceae": {
       "name": "Smilacaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Smilacaceae",
+        "text": "Familia que incluye las zarzaparrillas. Muchas son trepadoras con hojas simples en las que destacan varios nervios principales unidos por venas transversales.",
+        "contrast": "La nerviación forma una red visible. En la flor se reconocen seis tépalos dispuestos en dos series.",
+        "source": "https://www.asturnatura.com/familia/smilacaceae"
+      }
     },
     "family:Solanaceae": {
       "name": "Solanaceae",
@@ -5149,7 +5251,7 @@
       },
       "guide": {
         "name": "Solanaceae",
-        "text": "Familia de plantas con hojas generalmente alternas y flores que suelen presentar cinco piezas por verticilo. Los pétalos forman una corola soldada.",
+        "text": "Familia de plantas con hojas generalmente alternas y flores que suelen presentar cinco sépalos, cinco pétalos y cinco estambres. Los pétalos forman una corola soldada.",
         "contrast": "El fruto puede ser una baya o una cápsula. Comparar flores y frutos para distinguir sus géneros.",
         "source": "https://www.mobot.org/mobot/research/apweb/orders/solanalesweb.htm"
       }
@@ -5434,6 +5536,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Taxaceae",
+        "text": "Coníferas que incluyen los tejos. En Taxus, las hojas son planas y estrechas y las semillas se desarrollan individualmente.",
+        "contrast": "En el tejo, el arilo es una envoltura carnosa abierta por el extremo que deja ver parte de la semilla.",
+        "source": "https://www.mobot.org/MOBOT/research/apweb/orders/cupressalesweb.html"
       }
     },
     "family:Tellinidae": {
@@ -5536,7 +5644,13 @@
     },
     "family:Theaceae": {
       "name": "Theaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Theaceae",
+        "text": "Árboles y arbustos como las camelias, generalmente con hojas alternas, simples y de consistencia coriácea. Las flores suelen presentar numerosos estambres.",
+        "contrast": "Al examinar la flor se distinguen los pocos pétalos anchos de los numerosos filamentos que sostienen las anteras.",
+        "source": "https://www.asturnatura.com/familia/theaceae"
+      }
     },
     "family:Thecosmiliidae": {
       "name": "Thecosmiliidae",
@@ -5865,7 +5979,13 @@
     },
     "family:Verbenaceae": {
       "name": "Verbenaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Verbenaceae",
+        "text": "Familia de hierbas, arbustos y árboles con hojas a menudo opuestas. Son frecuentes las flores de simetría bilateral agrupadas en espigas o cabezuelas.",
+        "contrast": "En muchas verbenas la corola forma un tubo estrecho que se abre en lóbulos. La disposición de las flores ayuda a reconocer la inflorescencia.",
+        "source": "https://www.mobot.org/mobot/research/apweb/orders/studentthree.html"
+      }
     },
     "family:Vermetidae": {
       "name": "Vermetidae",
