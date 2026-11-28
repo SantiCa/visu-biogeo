@@ -39,7 +39,13 @@
     },
     "family:Acipenseridae": {
       "name": "Acipenseridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Acipenseridae",
+        "text": "Familia de peces que incluye los esturiones. Tienen cuerpo alargado, filas de placas óseas externas y boca situada en la cara inferior de la cabeza.",
+        "contrast": "Los barbillones situados delante de la boca y la cola con lóbulos desiguales ayudan a reconocerlos; el rostro y las placas varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f23.pdf#page=1"
+      }
     },
     "family:Acrididae": {
       "name": "Acrididae",
@@ -47,8 +53,8 @@
       "guide": {
         "name": "Acrididae",
         "text": "Familia de saltamontes con antenas generalmente cortas y patas posteriores adaptadas al salto. Muchas especies se alimentan de plantas.",
-        "contrast": "Sus antenas suelen ser más cortas que el cuerpo; en los tettigónidos suelen ser muy largas. Algunos acrídidos forman poblaciones migratorias, pero no todos.",
-        "source": "https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/"
+        "contrast": "Las antenas suelen ser más cortas que el cuerpo. Cuando se distingue el tímpano, se encuentra en el primer segmento abdominal.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/family-acrididae/"
       }
     },
     "family:Acropeltidae": {
@@ -65,7 +71,13 @@
     },
     "family:Actiniidae": {
       "name": "Actiniidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Actiniidae",
+        "text": "Familia de anémonas marinas con cuerpo blando y tentáculos alrededor del disco oral. Muchas se adhieren al sustrato mediante un disco basal.",
+        "contrast": "Las anémonas pueden contraer los tentáculos y la columna, por lo que su aspecto cambia; no son flores ni moluscos.",
+        "source": "https://www.asturnatura.com/familia/actiniidae"
+      }
     },
     "family:Aegithalidae": {
       "name": "Aegithalidae",
@@ -77,7 +89,13 @@
     },
     "family:Aeshnidae": {
       "name": "Aeshnidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Aeshnidae",
+        "text": "Libélulas grandes y de vuelo rápido, con ojos compuestos que ocupan gran parte de la cabeza. Muchas presentan marcas verdes o azules.",
+        "contrast": "Vistos desde arriba, los ojos se tocan. En las alas anteriores y posteriores se reconocen triángulos de venación semejantes.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-aeshnidae/"
+      }
     },
     "family:Agaricaceae": {
       "name": "Agaricaceae",
@@ -92,6 +110,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Agaricaceae",
+        "text": "Familia que reúne champiñones, parasoles y también formas cerradas como algunos pedos de lobo. Muchas especies son descomponedoras de restos vegetales.",
+        "contrast": "Unas forman sombrero y láminas; otras mantienen la masa fértil encerrada hasta la rotura del cuerpo fructífero.",
+        "source": "https://www.asturnatura.com/familia/agaricaceae"
       }
     },
     "family:Agelenidae": {
@@ -118,7 +142,13 @@
     },
     "family:Alaudidae": {
       "name": "Alaudidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Alaudidae",
+        "text": "Familia de paseriformes de espacios abiertos que incluye alondras y cogujadas. Muchas especies tienen plumaje pardo discreto y patas adaptadas a caminar por el suelo.",
+        "contrast": "Algunas lucen una cresta y muchas tienen una uña posterior larga; la forma y longitud de esta varían entre especies.",
+        "source": "https://animaldiversity.org/accounts/Alaudidae/"
+      }
     },
     "family:Alcaligenaceae": {
       "name": "Alcaligenaceae",
@@ -126,7 +156,13 @@
     },
     "family:Alcedinidae": {
       "name": "Alcedinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Alcedinidae",
+        "text": "Familia de martines pescadores, aves generalmente compactas, con cabeza grande, patas cortas y pico largo y robusto. Muchas presentan plumajes de colores vivos.",
+        "contrast": "No todos pescan: hay especies forestales que capturan insectos y otras presas terrestres; la forma del pico varía con la alimentación.",
+        "source": "https://animaldiversity.org/accounts/Alcedinidae/"
+      }
     },
     "family:Alcidae": {
       "name": "Alcidae",
@@ -152,7 +188,13 @@
     },
     "family:Alopiidae": {
       "name": "Alopiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Alopiidae",
+        "text": "Familia de tiburones conocidos como zorros marinos. Se caracteriza por el lóbulo superior de la aleta caudal, extraordinariamente alargado.",
+        "contrast": "La cola larga es un rasgo de reconocimiento importante; las especies difieren en el tamaño de los ojos y en otros detalles de la cabeza y las aletas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f04.pdf#page=1"
+      }
     },
     "family:Alosidae": {
       "name": "Alosidae",
@@ -182,7 +224,13 @@
     },
     "family:Amanitaceae": {
       "name": "Amanitaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Amanitaceae",
+        "text": "Familia de hongos que incluye Amanita y Limacella. Muchas especies forman setas con sombrero, láminas y pie central, aunque también existen formas con esporas retenidas en el interior.",
+        "contrast": "Al microscopio, las hifas de la lámina se curvan desde su eje central hacia ambas caras. En el pie aparecen células hinchadas que pueden estar aisladas o formar cadenas.",
+        "source": "https://www.asturnatura.com/familia/amanitaceae"
+      }
     },
     "family:Amaranthaceae": {
       "name": "Amaranthaceae",
@@ -190,7 +238,7 @@
       "guide": {
         "name": "Amaranthaceae",
         "text": "Familia diversa de hierbas y arbustos que incluye amaranto, acelga y salado. Muchas especies tienen flores pequeñas y poco llamativas agrupadas en inflorescencias.",
-        "contrast": "La clasificación amplia incluye los antiguos quenopodios: algunas especies viven en suelos salinos o tienen hojas carnosas, pero no todas comparten esos rasgos.",
+        "contrast": "La clasificación amplia incluye las plantas tradicionalmente clasificadas en Chenopodiaceae: algunas especies viven en suelos salinos o tienen hojas carnosas, pero no todas comparten esos rasgos.",
         "source": "https://www.mobot.org/MOBOT/research/APweb/orders/caryophyllalesweb.htm"
       }
     },
@@ -280,7 +328,13 @@
     },
     "family:Anguillidae": {
       "name": "Anguillidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Anguillidae",
+        "text": "Familia de peces que incluye las anguilas. Tienen cuerpo muy alargado y aletas dorsal, caudal y anal continuas, sin aletas pélvicas.",
+        "contrast": "Las anguilas se reproducen en el mar y muchas especies pasan parte de su vida en agua dulce; su aspecto alargado no es exclusivo de esta familia.",
+        "source": "https://www.fao.org/4/x0170f/x0170f24.pdf#page=5"
+      }
     },
     "family:Annonaceae": {
       "name": "Annonaceae",
@@ -364,7 +418,13 @@
     },
     "family:Apodidae": {
       "name": "Apodidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Apodidae",
+        "text": "Familia de vencejos, aves de vuelo rápido con alas largas y estrechas que capturan insectos en el aire. Sus patas son muy cortas y tienen garras para sujetarse.",
+        "contrast": "Se parecen en vuelo a las golondrinas, pero pertenecen a otra familia y suelen descansar aferrados a superficies verticales.",
+        "source": "https://animaldiversity.org/accounts/Apodidae/"
+      }
     },
     "family:Aporrhaidae": {
       "name": "Aporrhaidae",
@@ -406,7 +466,13 @@
     },
     "family:Araucariaceae": {
       "name": "Araucariaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Araucariaceae",
+        "text": "Coníferas resinosas con follaje persistente. Sus hojas varían desde escamas puntiagudas hasta láminas anchas y aplanadas.",
+        "contrast": "Los conos femeninos suelen crecer erguidos y pueden ser muy pesados. Conviene observarlos junto con las hojas, cuya forma puede cambiar dentro del mismo árbol.",
+        "source": "https://www.asturnatura.com/familia/araucariaceae"
+      }
     },
     "family:Arbaciidae": {
       "name": "Arbaciidae",
@@ -426,7 +492,13 @@
     },
     "family:Ardeidae": {
       "name": "Ardeidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ardeidae",
+        "text": "Familia de garzas, garcetas y avetoros, aves zancudas de pico y cuello alargados. Muchas capturan peces y otros animales en aguas someras.",
+        "contrast": "En vuelo las garzas recogen el cuello; las cigüeñas suelen llevarlo extendido.",
+        "source": "https://www.asturnatura.com/orden/ciconiiformes"
+      }
     },
     "family:Arecaceae": {
       "name": "Arecaceae",
@@ -455,7 +527,13 @@
     },
     "family:Argentinidae": {
       "name": "Argentinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Argentinidae",
+        "text": "Familia de peces marinos que incluye las argentinas. Muchos presentan cuerpo alargado y plateado, ojos relativamente grandes y una pequeña aleta adiposa.",
+        "contrast": "La aleta adiposa también aparece en otros grupos de peces; el tamaño de la boca y la posición de las aletas ayudan a distinguir especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f25.pdf"
+      }
     },
     "family:Argonautidae": {
       "name": "Argonautidae",
@@ -467,7 +545,13 @@
     },
     "family:Arionidae": {
       "name": "Arionidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Arionidae",
+        "text": "Familia de gasterópodos terrestres que incluye babosas del género Arion. Tienen cuerpo blando, sin concha externa visible, y el orificio respiratorio se sitúa en la parte anterior del manto.",
+        "contrast": "La coloración y el tamaño varían entre especies. La ausencia de concha externa también aparece en babosas de otras familias.",
+        "source": "https://www.asturnatura.com/familia/arionidae"
+      }
     },
     "family:Aristolochiaceae": {
       "name": "Aristolochiaceae",
@@ -485,7 +569,13 @@
     },
     "family:Asilidae": {
       "name": "Asilidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Asilidae",
+        "text": "Familia de moscas depredadoras conocidas como asílidos. Los adultos suelen tener patas fuertes, ojos prominentes y pelos en la cara alrededor del aparato bucal.",
+        "contrast": "Capturan otros insectos; algunas especies imitan el aspecto de abejas o abejorros, pero poseen un solo par de alas funcionales.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-asilidae/"
+      }
     },
     "family:Asparagaceae": {
       "name": "Asparagaceae",
@@ -528,7 +618,13 @@
     },
     "family:Aspleniaceae": {
       "name": "Aspleniaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Aspleniaceae",
+        "text": "Familia de helechos perennes con rizoma y frondes de formas variadas. Sus esporangios suelen agruparse en soros alargados sobre el envés, asociados a los nervios.",
+        "contrast": "En muchos Asplenium los soros son lineares y están protegidos por un indusio; las frondes pueden ser enteras o estar divididas.",
+        "source": "https://www.asturnatura.com/familia/aspleniaceae"
+      }
     },
     "family:Astacidae": {
       "name": "Astacidae",
@@ -555,7 +651,7 @@
       "guide": {
         "name": "Asteraceae",
         "text": "Plantas con flores pequeñas reunidas en capítulos, rodeados por brácteas que forman el involucro.",
-        "contrast": "Un capítulo reúne varias flores. Puede contener flores de formas distintas y su fruto es una cipsela.",
+        "contrast": "En muchos capítulos, las flores del borde tienen una lengüeta y las centrales son tubulares. Cada flor fértil puede formar su propio fruto, llamado cipsela.",
         "source": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.19590"
       }
     },
@@ -618,7 +714,13 @@
     },
     "family:Balistidae": {
       "name": "Balistidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Balistidae",
+        "text": "Familia de peces marinos que incluye los peces ballesta. Tienen cuerpo comprimido, piel resistente y una aleta dorsal anterior con espinas.",
+        "contrast": "La primera espina dorsal puede quedar bloqueada mediante la segunda; la coloración y el contorno varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f26.pdf#page=1"
+      }
     },
     "family:Bangiaceae": {
       "name": "Bangiaceae",
@@ -659,7 +761,13 @@
     },
     "family:Berycidae": {
       "name": "Berycidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Berycidae",
+        "text": "Familia de peces marinos que incluye los berices. Tienen cuerpo relativamente alto y comprimido, ojos grandes y aletas con radios espinosos.",
+        "contrast": "La forma de la aleta dorsal y el número de radios ayudan a distinguir especies; el tamaño del ojo no identifica por sí solo la familia.",
+        "source": "https://www.fao.org/4/x0170f/x0170f26.pdf#page=10"
+      }
     },
     "family:Betulaceae": {
       "name": "Betulaceae",
@@ -717,15 +825,33 @@
     },
     "family:Blechnaceae": {
       "name": "Blechnaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Blechnaceae",
+        "text": "Familia de helechos con rizomas y soros que suelen ser alargados y se sitúan en el envés de las frondes. Sus esporangios producen esporas de un solo tipo.",
+        "contrast": "En algunos géneros las frondes fértiles y estériles tienen aspecto diferente; la forma y disposición de los soros varían dentro de la familia.",
+        "source": "https://www.asturnatura.com/familia/blechnaceae"
+      }
     },
     "family:Blenniidae": {
       "name": "Blenniidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Blenniidae",
+        "text": "Familia de peces que incluye muchos blénidos. Suelen tener cuerpo alargado, piel sin escamas y vivir cerca del fondo en zonas costeras.",
+        "contrast": "Algunas especies poseen tentáculos sobre los ojos o en la cabeza; su presencia y forma varían y ayudan en la identificación.",
+        "source": "https://www.fao.org/4/x0170f/x0170f27.pdf"
+      }
     },
     "family:Boletaceae": {
       "name": "Boletaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Boletaceae",
+        "text": "Familia de hongos que incluye numerosos boletos. En muchos, la superficie fértil de la parte inferior del sombrero está formada por tubos que se abren mediante poros.",
+        "contrast": "Los poros pueden alargarse y recordar láminas; la forma de la superficie fértil por sí sola no identifica todas las especies.",
+        "source": "https://www.asturnatura.com/familia/boletaceae"
+      }
     },
     "family:Bombycidae": {
       "name": "Bombycidae",
@@ -758,7 +884,13 @@
     },
     "family:Bothidae": {
       "name": "Bothidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Bothidae",
+        "text": "Familia de peces planos que incluye los arnoglosos. Los adultos tienen el cuerpo comprimido y normalmente ambos ojos en el lado izquierdo.",
+        "contrast": "La cara ocular suele estar pigmentada y la ciega es más clara; el tamaño de la boca y la forma de las aletas varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f28.pdf"
+      }
     },
     "family:Bovidae": {
       "name": "Bovidae",
@@ -777,7 +909,13 @@
     },
     "family:Bramidae": {
       "name": "Bramidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Bramidae",
+        "text": "Peces marinos de cuerpo comprimido lateralmente que incluyen la japuta. En Brama brama, el perfil de la frente es convexo y la boca se abre oblicuamente.",
+        "contrast": "En la japuta, las bases largas de la dorsal y la anal recorren buena parte del contorno del cuerpo y contrastan con el estrecho pedúnculo caudal.",
+        "source": "https://www.fao.org/4/x0170f/x0170f30.pdf"
+      }
     },
     "family:Branchiostomatidae": {
       "name": "Branchiostomatidae",
@@ -885,11 +1023,23 @@
     },
     "family:Calliphoridae": {
       "name": "Calliphoridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Calliphoridae",
+        "text": "Moscas entre las que abundan los adultos con brillo azul o verde metálico. En la base de las alas se aprecian escamas membranosas prominentes, llamadas calípteros.",
+        "contrast": "Con lupa puede observarse la arista plumosa de la antena. La combinación de estos rasgos orienta mejor que el brillo por sí solo.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-calliphoridae/"
+      }
     },
     "family:Calopterygidae": {
       "name": "Calopterygidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Calopterygidae",
+        "text": "Caballitos del diablo de alas relativamente anchas, a menudo oscuras o con bandas. Muchos adultos tienen reflejos metálicos.",
+        "contrast": "Entre la base del ala y el nodo, un engrosamiento del borde delantero, se ven numerosas venas transversales, habitualmente diez o más.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-calopterygidae/"
+      }
     },
     "family:Calymenidae": {
       "name": "Calymenidae",
@@ -897,7 +1047,13 @@
     },
     "family:Calyptraeidae": {
       "name": "Calyptraeidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Calyptraeidae",
+        "text": "Familia de gasterópodos marinos que incluye las crepídulas y los sombrerillos chinos. Sus conchas pueden ser bajas, con forma de copa o de zapatilla.",
+        "contrast": "Muchas especies presentan una lámina o tabique en el interior de la concha; la forma externa varía y puede parecerse a la de otras lapas.",
+        "source": "https://www.fao.org/4/x0169f/x0169f62.pdf"
+      }
     },
     "family:Cambaridae": {
       "name": "Cambaridae",
@@ -984,11 +1140,23 @@
     },
     "family:Carangidae": {
       "name": "Carangidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Carangidae",
+        "text": "Familia de peces marinos que incluye jureles, pámpanos y serviolas. Su cuerpo suele estar comprimido lateralmente y muchas especies tienen cola ahorquillada.",
+        "contrast": "Algunos carángidos presentan escudetes óseos en la línea lateral, pero la forma del cuerpo y el desarrollo de estos escudos varían.",
+        "source": "https://www.fao.org/4/x0170f/x0170f31.pdf"
+      }
     },
     "family:Carcharhinidae": {
       "name": "Carcharhinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Carcharhinidae",
+        "text": "Tiburones de cuerpo fusiforme, con cinco aberturas branquiales por lado y dos aletas dorsales sin espinas. En muchas especies destaca la primera dorsal triangular.",
+        "contrast": "El párpado inferior móvil puede cubrir el ojo. La forma de los dientes y la posición de las dorsales ayudan a separar especies de silueta parecida.",
+        "source": "https://www.fao.org/4/x0170f/x0170f04.pdf"
+      }
     },
     "family:Carcinidae": {
       "name": "Carcinidae",
@@ -996,7 +1164,13 @@
     },
     "family:Cardiidae": {
       "name": "Cardiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cardiidae",
+        "text": "Familia de bivalvos que incluye berberechos y bucardas. Muchas especies tienen valvas abombadas con costillas que irradian desde el umbo y un pie musculoso.",
+        "contrast": "Las costillas pueden ser lisas o llevar espinas y tubérculos; su número y ornamentación ayudan a distinguir especies.",
+        "source": "https://www.fao.org/4/x0169f/x0169f45.pdf"
+      }
     },
     "family:Cardiolidae": {
       "name": "Cardiolidae",
@@ -1049,7 +1223,13 @@
     },
     "family:Cepolidae": {
       "name": "Cepolidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cepolidae",
+        "text": "Familia de peces marinos que incluye las cintas del género Cepola. En estas, el cuerpo es largo, estrecho de perfil y muy comprimido lateralmente.",
+        "contrast": "En Cepola macrophthalma, la cabeza es corta y la altura del cuerpo disminuye gradualmente hacia la punta de la cola.",
+        "source": "https://www.fao.org/4/x0170f/x0170f35.pdf"
+      }
     },
     "family:Cerambycidae": {
       "name": "Cerambycidae",
@@ -1094,7 +1274,13 @@
     },
     "family:Cetorhinidae": {
       "name": "Cetorhinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cetorhinidae",
+        "text": "Familia del tiburón peregrino, Cetorhinus maximus. Las cinco hendiduras branquiales de cada lado son tan largas que rodean casi toda la cabeza.",
+        "contrast": "Dentro de los arcos branquiales, unas estructuras finas a modo de peine retienen el plancton que entra por la boca.",
+        "source": "https://www.fao.org/4/x0170f/x0170f05.pdf"
+      }
     },
     "family:Cettiidae": {
       "name": "Cettiidae",
@@ -1132,7 +1318,13 @@
     },
     "family:Chimaeridae": {
       "name": "Chimaeridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Chimaeridae",
+        "text": "Peces cartilaginosos de cabeza grande y cola que se afina hacia el extremo. Una cubierta carnosa deja visible una sola abertura branquial a cada lado.",
+        "contrast": "La primera aleta dorsal lleva una espina fuerte. La boca presenta placas dentarias que trituran el alimento.",
+        "source": "https://www.fao.org/4/x0170f/x0170f17.pdf"
+      }
     },
     "family:Chitonidae": {
       "name": "Chitonidae",
@@ -1160,15 +1352,33 @@
     },
     "family:Chrysomelidae": {
       "name": "Chrysomelidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Chrysomelidae",
+        "text": "Familia de escarabajos que incluye numerosos comedores de hojas. Los adultos suelen tener cuerpo ovalado y élitros que cubren el abdomen.",
+        "contrast": "Muchas especies son coloridas o presentan dibujos, pero no todas; sus larvas y adultos se alimentan principalmente de plantas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-chrysomelidae/"
+      }
     },
     "family:Chrysopidae": {
       "name": "Chrysopidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Chrysopidae",
+        "text": "Familia de neurópteros que incluye las crisopas verdes. Los adultos suelen tener cuerpo delicado y dos pares de alas transparentes con abundantes nervaduras.",
+        "contrast": "Muchas larvas son depredadoras de pequeños artrópodos; los adultos pueden tener una alimentación distinta.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-neuroptera/family-chrysopidae/"
+      }
     },
     "family:Cicadidae": {
       "name": "Cicadidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cicadidae",
+        "text": "Familia de hemípteros que incluye las cigarras. Los adultos tienen ojos prominentes, antenas cortas y alas membranosas con nervaduras visibles.",
+        "contrast": "Los machos de muchas especies producen sonidos mediante órganos abdominales; las ninfas viven bajo tierra y se alimentan de savia de raíces.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-homoptera/family-cicadidae/"
+      }
     },
     "family:Cicindelidae": {
       "name": "Cicindelidae",
@@ -1176,7 +1386,13 @@
     },
     "family:Ciconiidae": {
       "name": "Ciconiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ciconiidae",
+        "text": "Familia de cigüeñas y marabúes, aves de patas y cuello largos y pico desarrollado. Frecuentan ambientes diversos, incluidos humedales y espacios abiertos.",
+        "contrast": "En vuelo las cigüeñas suelen llevar el cuello extendido, mientras las garzas suelen recogerlo.",
+        "source": "https://www.asturnatura.com/orden/ciconiiformes"
+      }
     },
     "family:Cidaridae": {
       "name": "Cidaridae",
@@ -1260,7 +1476,13 @@
     },
     "family:Clupeidae": {
       "name": "Clupeidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Clupeidae",
+        "text": "Familia de peces que incluye sardinas, arenques y especies afines. Muchos tienen cuerpo comprimido, escamas plateadas y una sola aleta dorsal.",
+        "contrast": "Numerosas especies forman bancos, pero la forma del cuerpo y el hábitat varían; las escamas plateadas no bastan para identificar la familia.",
+        "source": "https://www.fao.org/4/x0170f/x0170f36.pdf"
+      }
     },
     "family:Clypeasteridae": {
       "name": "Clypeasteridae",
@@ -1297,7 +1519,13 @@
     },
     "family:Coenagrionidae": {
       "name": "Coenagrionidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Coenagrionidae",
+        "text": "Caballitos del diablo de abdomen largo y delgado y alas estrechas, generalmente transparentes. A menudo se posan en vegetación baja cerca del agua.",
+        "contrast": "Suelen reunir las alas sobre el dorso al posarse. Antes del nodo se distinguen dos venas transversales en cada ala.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-coenagrionidae/"
+      }
     },
     "family:Colubridae": {
       "name": "Colubridae",
@@ -1325,7 +1553,13 @@
     },
     "family:Congridae": {
       "name": "Congridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Congridae",
+        "text": "Peces de cuerpo alargado que incluyen los congrios y las anguilas jardineras. La parte anterior suele ser cilíndrica y la posterior se comprime hacia la cola.",
+        "contrast": "En Conger se distinguen las pectorales detrás de la cabeza y una dorsal que continúa hasta la cola. Las morenas carecen de pectorales.",
+        "source": "https://www.fao.org/4/x0170f/x0170f38.pdf"
+      }
     },
     "family:Conidae": {
       "name": "Conidae",
@@ -1381,7 +1615,13 @@
     },
     "family:Corvidae": {
       "name": "Corvidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Corvidae",
+        "text": "Familia de paseriformes que incluye cuervos, urracas, arrendajos y chovas. Suelen tener patas robustas, pico fuerte y una alimentación variada.",
+        "contrast": "El plumaje no siempre es negro: varios arrendajos y urracas muestran colores contrastados; la forma del pico también varía.",
+        "source": "https://www.asturnatura.com/familia/corvidae"
+      }
     },
     "family:Corynebacteriaceae": {
       "name": "Corynebacteriaceae",
@@ -1441,7 +1681,13 @@
     },
     "family:Culicidae": {
       "name": "Culicidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Culicidae",
+        "text": "Familia de dípteros que incluye los mosquitos. Los adultos tienen cuerpo fino, patas largas y una probóscide alargada; las larvas y pupas son acuáticas.",
+        "contrast": "En numerosas especies las hembras toman sangre, pero los machos no lo hacen y no todos los mosquitos comparten los mismos hábitos alimentarios.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-culicidae/"
+      }
     },
     "family:Cunnolitidae": {
       "name": "Cunnolitidae",
@@ -1460,11 +1706,23 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Cupressaceae",
+        "text": "Coníferas que comprenden cipreses, enebros y secuoyas. En cipreses y enebros las hojas suelen disponerse por pares opuestos o en verticilos.",
+        "contrast": "Los conos del ciprés tienen escamas leñosas. En el enebro las escamas se vuelven carnosas y forman el gálbulo.",
+        "source": "https://www.asturnatura.com/familia/cupressaceae"
       }
     },
     "family:Curculionidae": {
       "name": "Curculionidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Curculionidae",
+        "text": "Familia diversa de escarabajos que incluye muchos gorgojos. En numerosas especies la cabeza se prolonga en un rostro y las antenas son acodadas.",
+        "contrast": "La longitud del rostro varía mucho entre especies; las larvas viven en distintos tejidos vegetales o productos almacenados.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-curculionidae/"
+      }
     },
     "family:Cutleriaceae": {
       "name": "Cutleriaceae",
@@ -1487,7 +1745,13 @@
     },
     "family:Cycadaceae": {
       "name": "Cycadaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cycadaceae",
+        "text": "Gimnospermas del género Cycas con una corona de hojas pinnadas. Cada folíolo presenta un nervio central sin ramificar.",
+        "contrast": "En el pie femenino, las hojas fértiles llevan óvulos en sus márgenes y forman un conjunto laxo alrededor del ápice.",
+        "source": "https://www.nzplants.auckland.ac.nz/en/about/seed-plants-non-flowering/introduced-groups/cycads.html"
+      }
     },
     "family:Cyclolitidae": {
       "name": "Cyclolitidae",
@@ -1529,7 +1793,13 @@
     },
     "family:Cytinaceae": {
       "name": "Cytinaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cytinaceae",
+        "text": "Plantas parásitas que viven dentro de los tejidos de su hospedador durante gran parte de su ciclo. Al florecer, emergen brotes con hojas reducidas a escamas.",
+        "contrast": "La parte visible puede consistir casi por completo en flores. Los frutos carnosos contienen muchas semillas pequeñas.",
+        "source": "https://www.mobot.org/MOBOT/research/APweb/orders/malvalesweb.htm"
+      }
     },
     "family:Dacrymycetaceae": {
       "name": "Dacrymycetaceae",
@@ -1564,11 +1834,23 @@
     },
     "family:Dasyatidae": {
       "name": "Dasyatidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Dasyatidae",
+        "text": "Rayas de fondo con las aletas pectorales unidas a la cabeza en un disco y una cola habitualmente larga y delgada. Muchas llevan uno o varios aguijones caudales.",
+        "contrast": "La forma del hocico, el contorno del disco y los pliegues cutáneos de la cola ayudan a distinguir las especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f12.pdf"
+      }
     },
     "family:Davalliaceae": {
       "name": "Davalliaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Davalliaceae",
+        "text": "Helechos con rizomas rastreros cubiertos de escamas, que a menudo crecen sobre árboles o rocas. Las frondes nacen a intervalos a lo largo del rizoma.",
+        "contrast": "Los soros se sitúan cerca del margen de los segmentos de la fronde. Su cubierta protectora puede formar una pequeña copa abierta hacia el borde.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Deinotheriidae": {
       "name": "Deinotheriidae",
@@ -1664,7 +1946,13 @@
     },
     "family:Drosophyllaceae": {
       "name": "Drosophyllaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Drosophyllaceae",
+        "text": "Familia representada por Drosophyllum lusitanicum, planta carnívora de base leñosa y hojas largas y estrechas con glándulas pegajosas.",
+        "contrast": "Las glándulas se alinean a lo largo de la hoja. La presa queda adherida a sus secreciones y la hoja joven se enrolla hacia fuera.",
+        "source": "https://www.mobot.org/MOBOT/Research/APweb/orders/caryophyllalesweb.htm"
+      }
     },
     "family:Dryopteridaceae": {
       "name": "Dryopteridaceae",
@@ -1687,7 +1975,13 @@
     },
     "family:Dytiscidae": {
       "name": "Dytiscidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Dytiscidae",
+        "text": "Familia de escarabajos acuáticos nadadores, con cuerpo generalmente ovalado y patas posteriores adaptadas al desplazamiento en el agua.",
+        "contrast": "Adultos y larvas son depredadores. Su forma hidrodinámica contrasta con la de escarabajos terrestres, aunque existen otros coleópteros acuáticos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-dytiscidae/"
+      }
     },
     "family:Ebenaceae": {
       "name": "Ebenaceae",
@@ -1721,11 +2015,23 @@
     },
     "family:Elaeagnaceae": {
       "name": "Elaeagnaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Elaeagnaceae",
+        "text": "Árboles y arbustos como Elaeagnus e Hippophae. Las hojas suelen llevar escamas diminutas que les dan reflejos plateados o pardos.",
+        "contrast": "Con lupa se observa que ese brillo procede de la cubierta de escamas, especialmente densa en el envés de muchas especies.",
+        "source": "https://www.mobot.org/mobot/research/apweb/orders/rosalesweb.htm"
+      }
     },
     "family:Elateridae": {
       "name": "Elateridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Elateridae",
+        "text": "Familia de escarabajos que incluye los saltadores o elatéridos. Muchos adultos tienen cuerpo alargado y un mecanismo que produce un chasquido al flexionar el tórax.",
+        "contrast": "El mecanismo puede impulsar al animal cuando está boca arriba; las larvas suelen ser alargadas y reciben el nombre de gusanos de alambre.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-elateridae/"
+      }
     },
     "family:Electridae": {
       "name": "Electridae",
@@ -1757,7 +2063,13 @@
     },
     "family:Emberizidae": {
       "name": "Emberizidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Emberizidae",
+        "text": "Familia de paseriformes que incluye escribanos, por lo común pequeños y con pico cónico. Muchas especies consumen semillas y presentan tonos pardos o grises.",
+        "contrast": "El plumaje y la intensidad de las marcas varían entre especies y sexos; no todos los escribanos tienen el mismo patrón.",
+        "source": "https://animaldiversity.org/accounts/Emberizidae/"
+      }
     },
     "family:Empusidae": {
       "name": "Empusidae",
@@ -1807,6 +2119,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Ephedraceae",
+        "text": "Gimnospermas arbustivas del género Ephedra, con hojas opuestas o verticiladas y órganos reproductores agrupados en pequeños conos.",
+        "contrast": "En muchas especies las brácteas del cono femenino se vuelven carnosas al madurar y rodean las semillas.",
+        "source": "https://www.asturnatura.com/familia/ephedraceae"
       }
     },
     "family:Ephemeridae": {
@@ -1827,7 +2145,13 @@
     },
     "family:Equisetaceae": {
       "name": "Equisetaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Equisetaceae",
+        "text": "Familia de plantas vasculares que incluye las colas de caballo. Presentan rizomas y tallos articulados con nudos, donde se disponen hojas pequeñas soldadas en vainas.",
+        "contrast": "Las esporas se producen en estructuras terminales llamadas estróbilos. Algunas especies tienen tallos fértiles distintos de los vegetativos.",
+        "source": "https://www.asturnatura.com/familia/equisetaceae"
+      }
     },
     "family:Erebidae": {
       "name": "Erebidae",
@@ -1915,7 +2239,13 @@
     },
     "family:Exocoetidae": {
       "name": "Exocoetidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Exocoetidae",
+        "text": "Peces voladores de aguas superficiales. Sus grandes aletas pectorales se abren lateralmente y permiten planear tras salir del agua.",
+        "contrast": "En algunas especies también se alargan las aletas pélvicas, de modo que se distinguen dos pares de superficies de planeo.",
+        "source": "https://www.fao.org/4/x0170f/x0170f40.pdf"
+      }
     },
     "family:Fabaceae": {
       "name": "Fabaceae",
@@ -2014,11 +2344,23 @@
     },
     "family:Formicidae": {
       "name": "Formicidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Formicidae",
+        "text": "Familia de himenópteros sociales que incluye las hormigas. Presentan antenas generalmente acodadas y una cintura estrecha con uno o dos segmentos nodosos.",
+        "contrast": "Las obreras suelen carecer de alas, mientras los reproductores pueden tenerlas durante una fase de su vida; las colonias y dietas son diversas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hymenoptera/family-formicidae/"
+      }
     },
     "family:Fringillidae": {
       "name": "Fringillidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Fringillidae",
+        "text": "Familia de paseriformes que incluye pinzones, jilgueros, verderones y piquituertos. Muchos tienen picos fuertes y consumen semillas.",
+        "contrast": "La forma del pico varía: los piquituertos presentan mandíbulas cruzadas, a diferencia de otros fringílidos de pico cónico.",
+        "source": "https://www.asturnatura.com/naturaleza/guias/aves/fringilidos/"
+      }
     },
     "family:Fucaceae": {
       "name": "Fucaceae",
@@ -2068,6 +2410,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Geastraceae",
+        "text": "Familia de hongos que incluye las estrellas de tierra. En Geastrum la envoltura externa se abre en brazos y deja expuesta una bolsa que contiene las esporas.",
+        "contrast": "En Geastrum las esporas salen por una abertura situada en la parte superior de la bolsa; la forma de esa abertura ayuda a distinguir especies.",
+        "source": "https://www.asturnatura.com/genero/geastrum"
       }
     },
     "family:Gekkonidae": {
@@ -2112,14 +2460,20 @@
       "rank": "family",
       "guide": {
         "name": "Geraniaceae",
-        "text": "Familia que incluye geranios y alfilerillos, con hojas frecuentemente lobuladas o divididas y flores de cinco piezas. El fruto suele tener un pico alargado y separarse en unidades de dispersión.",
+        "text": "Familia que incluye geranios y alfilerillos, con hojas frecuentemente lobuladas o divididas y flores generalmente con cinco sépalos y cinco pétalos. El fruto suele tener un pico alargado y separarse en unidades de dispersión.",
         "contrast": "El pico del fruto ayuda a reconocer muchos de sus géneros; la forma de las hojas y la simetría de las flores varían dentro de la familia.",
         "source": "https://www.mobot.org/MOBOT/research/APweb/orders/geranialesweb.htm"
       }
     },
     "family:Gerridae": {
       "name": "Gerridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gerridae",
+        "text": "Familia de chinches conocidas como zapateros. Se desplazan sobre la superficie del agua con patas largas y capturan pequeños animales mediante su aparato bucal perforador.",
+        "contrast": "Las patas medias y posteriores reparten el peso sobre la superficie; no deben confundirse con las de insectos que nadan sumergidos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-gerridae/"
+      }
     },
     "family:Gesneriaceae": {
       "name": "Gesneriaceae",
@@ -2141,7 +2495,13 @@
     },
     "family:Ginkgoaceae": {
       "name": "Ginkgoaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ginkgoaceae",
+        "text": "Ginkgo biloba, único representante vivo de la familia, es un árbol caducifolio con hojas en abanico que nacen también sobre brotes cortos.",
+        "contrast": "El borde de la hoja puede presentar una escotadura central más o menos profunda. Las venas se bifurcan repetidamente desde la base de la lámina.",
+        "source": "https://www.mobot.org/MOBOT/research/aPweb/orders/ginkgoales.html"
+      }
     },
     "family:Glaucidae": {
       "name": "Glaucidae",
@@ -2195,7 +2555,13 @@
     },
     "family:Gobiidae": {
       "name": "Gobiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gobiidae",
+        "text": "Familia diversa de peces que incluye los gobios. Muchas especies son pequeñas y viven cerca del fondo, con dos aletas dorsales y aletas pélvicas a menudo unidas en un disco.",
+        "contrast": "El disco pélvico ayuda a adherirse al sustrato, pero su desarrollo varía; existen gobios marinos, de estuario y de agua dulce.",
+        "source": "https://www.fao.org/4/x0170f/x0170f44.pdf"
+      }
     },
     "family:Gobionidae": {
       "name": "Gobionidae",
@@ -2207,7 +2573,13 @@
     },
     "family:Gomphidae": {
       "name": "Gomphidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gomphidae",
+        "text": "Libélulas con los ojos compuestos bien separados. En muchas, los últimos segmentos del abdomen se ensanchan y forman una maza.",
+        "contrast": "La separación de los ojos ayuda a reconocer incluso las especies cuya maza apenas se aprecia.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-gomphidae/"
+      }
     },
     "family:Gomphotheriidae": {
       "name": "Gomphotheriidae",
@@ -2251,11 +2623,23 @@
     },
     "family:Gryllidae": {
       "name": "Gryllidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gryllidae",
+        "text": "Familia de ortópteros que incluye numerosos grillos. Suelen tener antenas largas y finas, patas posteriores adaptadas al salto y órganos auditivos en las tibias anteriores.",
+        "contrast": "Muchos machos producen sonidos al frotar las alas. Las hembras de numerosas especies tienen un ovipositor alargado.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/family-gryllidae/"
+      }
     },
     "family:Gryllotalpidae": {
       "name": "Gryllotalpidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gryllotalpidae",
+        "text": "Ortópteros conocidos como grillotopos. El primer par de patas es ancho y está especializado en excavar galerías en el suelo.",
+        "contrast": "La forma de pala de las patas delanteras permite distinguirlos de otros grillos. Según la especie, se alimentan de raíces o de pequeños animales.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/family-gryllotalpidae/"
+      }
     },
     "family:Gryphaeidae": {
       "name": "Gryphaeidae",
@@ -2302,7 +2686,13 @@
     },
     "family:Helvellaceae": {
       "name": "Helvellaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Helvellaceae",
+        "text": "Familia de hongos ascomicetos que incluye el género Helvella. Sus fructificaciones pueden tener formas de copa o de silla de montar, a menudo sostenidas por un pie.",
+        "contrast": "En Helvella, la parte fértil puede plegarse en lóbulos con forma de silla de montar. En las colmenillas del género Morchella se distinguen numerosas cavidades delimitadas por crestas.",
+        "source": "https://www.asturnatura.com/orden/pezizales"
+      }
     },
     "family:Hexabranchidae": {
       "name": "Hexabranchidae",
@@ -2310,7 +2700,13 @@
     },
     "family:Hexanchidae": {
       "name": "Hexanchidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Hexanchidae",
+        "text": "Tiburones de boca amplia que presentan seis o siete aberturas branquiales a cada lado. Su única aleta dorsal queda muy atrás en el cuerpo.",
+        "contrast": "En la mandíbula inferior destacan dientes anchos con varias puntas alineadas como los dientes de un peine.",
+        "source": "https://www.fao.org/4/x0170f/x0170f05.pdf"
+      }
     },
     "family:Hiatellidae": {
       "name": "Hiatellidae",
@@ -2338,7 +2734,13 @@
     },
     "family:Hirundinidae": {
       "name": "Hirundinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Hirundinidae",
+        "text": "Familia de golondrinas y aviones, paseriformes de alas largas y boca ancha que capturan insectos mientras vuelan. Muchas especies son migradoras.",
+        "contrast": "Algunas construyen nidos con barro y otras excavan túneles en taludes; la cola suele ser ahorquillada, con variaciones entre especies.",
+        "source": "https://www.asturnatura.com/familia/hirundinidae"
+      }
     },
     "family:Holothuriidae": {
       "name": "Holothuriidae",
@@ -2353,9 +2755,9 @@
       "rank": "family",
       "guide": {
         "name": "Hominidae",
-        "text": "Familia de primates que incluye a los humanos, chimpancés, gorilas y orangutanes, junto con formas fósiles.",
-        "contrast": "Comparar cráneo, dentición y esqueleto. Los rasgos concretos varían entre sus linajes.",
-        "source": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"
+        "text": "Familia de primates que incluye a humanos, chimpancés, bonobos, gorilas y orangutanes. Sus miembros actuales son de cuerpo robusto y carecen de cola.",
+        "contrast": "El dedo gordo del pie es oponible en los grandes simios actuales, salvo en los humanos, en quienes se alinea con los otros dedos.",
+        "source": "https://animaldiversity.org/accounts/Hominidae/"
       }
     },
     "family:Hormathiidae": {
@@ -2392,7 +2794,13 @@
     },
     "family:Hylidae": {
       "name": "Hylidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Hylidae",
+        "text": "Familia de ranas que incluye numerosas especies trepadoras con discos adhesivos en los dedos. Sus modos de vida son variados y también hay formas terrestres o acuáticas.",
+        "contrast": "Los discos facilitan la adhesión en muchas especies arborícolas, pero no todos los miembros de la familia tienen los mismos hábitos.",
+        "source": "https://animaldiversity.org/accounts/Hylidae/"
+      }
     },
     "family:Hymenogastraceae": {
       "name": "Hymenogastraceae",
@@ -2400,7 +2808,13 @@
     },
     "family:Hymenophyllaceae": {
       "name": "Hymenophyllaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Hymenophyllaceae",
+        "text": "Familia de helechos de frondes generalmente muy finas y translúcidas. Sus soros suelen situarse cerca del margen de la fronde y están protegidos por una envoltura.",
+        "contrast": "La envoltura del soro puede ser tubular o estar formada por dos valvas; muchas especies viven en ambientes muy húmedos.",
+        "source": "https://www.asturnatura.com/familia/hymenophyllaceae"
+      }
     },
     "family:Hypericaceae": {
       "name": "Hypericaceae",
@@ -2418,7 +2832,13 @@
     },
     "family:Ichneumonidae": {
       "name": "Ichneumonidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ichneumonidae",
+        "text": "Avispas parasitoides generalmente esbeltas, de antenas largas con numerosos segmentos. Las larvas de muchas especies se desarrollan en otros insectos inmaduros.",
+        "contrast": "El ovipositor sobresale mucho en algunas hembras. Para reconocer ejemplares con ovipositor corto también se examinan la venación alar y los segmentos de las antenas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hymenoptera/family-ichneumonidae/"
+      }
     },
     "family:Iguanidae": {
       "name": "Iguanidae",
@@ -2500,7 +2920,13 @@
     },
     "family:Labridae": {
       "name": "Labridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Labridae",
+        "text": "Familia de peces marinos que incluye lábridos y doncellas. Muchas especies tienen labios desarrollados, dientes visibles y colores variados.",
+        "contrast": "La coloración puede cambiar con la edad o el sexo; algunas especies también cambian de sexo durante su vida.",
+        "source": "https://www.fao.org/4/x0170f/x0170f47.pdf"
+      }
     },
     "family:Lacertidae": {
       "name": "Lacertidae",
@@ -2533,7 +2959,13 @@
     },
     "family:Lamnidae": {
       "name": "Lamnidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Lamnidae",
+        "text": "Familia de tiburones que incluye el tiburón blanco, los marrajos y el cailón. Tienen cuerpo fusiforme, cinco hendiduras branquiales a cada lado y una cola con dos lóbulos bien desarrollados.",
+        "contrast": "Los lámnidos son nadadores activos; el tamaño, la forma de los dientes y la coloración permiten diferenciar sus especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f05.pdf"
+      }
     },
     "family:Lampridae": {
       "name": "Lampridae",
@@ -2549,11 +2981,23 @@
     },
     "family:Laridae": {
       "name": "Laridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Laridae",
+        "text": "Familia de aves acuáticas que incluye gaviotas, charranes y rayadores. Se observan en medios marinos y también en aguas continentales.",
+        "contrast": "Las gaviotas suelen tener aspecto más robusto; muchos charranes poseen alas estrechas y cola ahorquillada.",
+        "source": "https://www.asturnatura.com/naturaleza/guias/aves/charranes-pagazas/"
+      }
     },
     "family:Lasiocampidae": {
       "name": "Lasiocampidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Lasiocampidae",
+        "text": "Familia de polillas de cuerpo y patas frecuentemente peludos. Sus orugas se alimentan de hojas y algunas construyen refugios de seda en la vegetación.",
+        "contrast": "Los adultos suelen presentar antenas bipectinadas y, en la clave consultada, las alas posteriores carecen de frenillo.",
+        "source": "https://genent.cals.ncsu.edu/kwik-key-lepidoptera30/"
+      }
     },
     "family:Latimeriidae": {
       "name": "Latimeriidae",
@@ -2605,7 +3049,13 @@
     },
     "family:Lestidae": {
       "name": "Lestidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Lestidae",
+        "text": "Caballitos del diablo que frecuentan aguas quietas o lentas. Muchos adultos presentan reflejos verdes o bronceados.",
+        "contrast": "Al descansar suelen mantener las alas entreabiertas, una postura que permite distinguirlos de muchos otros caballitos del diablo.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-lestidae/"
+      }
     },
     "family:Leuciscidae": {
       "name": "Leuciscidae",
@@ -2628,7 +3078,13 @@
     },
     "family:Libellulidae": {
       "name": "Libellulidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Libellulidae",
+        "text": "Libélulas frecuentes en charcas y lagos. Muchas presentan manchas en las alas y dibujos de color en el tórax o el abdomen.",
+        "contrast": "En el ala posterior, varias venas delimitan una figura semejante a un pie con talón y punta. Este detalle ayuda a identificar ejemplares de alas transparentes.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-libellulidae/"
+      }
     },
     "family:Lichinaceae": {
       "name": "Lichinaceae",
@@ -2701,7 +3157,13 @@
     },
     "family:Loliginidae": {
       "name": "Loliginidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Loliginidae",
+        "text": "Familia de cefalópodos que incluye muchos calamares costeros. Su cuerpo es alargado, con aletas en el manto y una concha interna fina llamada pluma.",
+        "contrast": "La pluma del calamar es delgada y flexible, mientras la jibia de una sepia es calcificada; la forma de las aletas varía entre especies.",
+        "source": "https://www.asturnatura.com/familia/loliginidae"
+      }
     },
     "family:Lomentariaceae": {
       "name": "Lomentariaceae",
@@ -2724,7 +3186,13 @@
     },
     "family:Lophiidae": {
       "name": "Lophiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Lophiidae",
+        "text": "Familia de peces marinos que incluye los rapes. Tienen cabeza ancha y aplanada, boca grande y un radio de la aleta dorsal modificado como señuelo.",
+        "contrast": "El señuelo se sitúa por delante de la boca y ayuda a atraer presas; el aspecto de la cabeza contrasta con el cuerpo que se estrecha hacia la cola.",
+        "source": "https://www.fao.org/4/x0170f/x0170f50.pdf"
+      }
     },
     "family:Lotidae": {
       "name": "Lotidae",
@@ -2777,6 +3245,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Lycopodiaceae",
+        "text": "Familia de licopodios, plantas vasculares perennes con hojas pequeñas de un solo nervio y reproducción mediante esporas. Sus esporangios se sitúan asociados a hojas fértiles.",
+        "contrast": "En algunos géneros las hojas fértiles forman estróbilos visibles; los licopodios pertenecen a un linaje distinto del de los helechos.",
+        "source": "https://www.asturnatura.com/familia/lycopodiaceae"
       }
     },
     "family:Lycosidae": {
@@ -2876,7 +3350,13 @@
     },
     "family:Marsileaceae": {
       "name": "Marsileaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Marsileaceae",
+        "text": "Helechos de medios acuáticos o encharcados que producen dos tipos de esporas. Sus esporangios se agrupan dentro de estructuras resistentes llamadas esporocarpos.",
+        "contrast": "En Marsilea la hoja suele dividirse en cuatro folíolos que recuerdan a un trébol. En Pilularia las hojas son estrechas y carecen de esos folíolos.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Meandrinidae": {
       "name": "Meandrinidae",
@@ -2912,7 +3392,13 @@
     },
     "family:Meloidae": {
       "name": "Meloidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Meloidae",
+        "text": "Escarabajos de cuerpo alargado, pronoto estrecho y élitros relativamente blandos. En los adultos, cada uña del pie suele presentar dos ramas.",
+        "contrast": "Comparten con muchos tenebriónidos la fórmula tarsal 5-5-4. La división de las uñas ayuda a distinguirlos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-meloidae/"
+      }
     },
     "family:Membracidae": {
       "name": "Membracidae",
@@ -2924,7 +3410,13 @@
     },
     "family:Merlucciidae": {
       "name": "Merlucciidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Merlucciidae",
+        "text": "Familia de peces marinos que incluye las merluzas. Presentan cuerpo alargado, boca grande y aletas dorsales y anal bien desarrolladas.",
+        "contrast": "La forma de las aletas y la posición de la boca ayudan a diferenciar merluzas de otros peces de aspecto parecido; existen variaciones entre géneros.",
+        "source": "https://www.fao.org/4/x0170f/x0170f52.pdf"
+      }
     },
     "family:Meropidae": {
       "name": "Meropidae",
@@ -2944,11 +3436,23 @@
     },
     "family:Mobulidae": {
       "name": "Mobulidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Mobulidae",
+        "text": "Familia de rayas marinas que incluye mantas y mobulas. Sus aletas pectorales forman un disco muy ancho y presentan prolongaciones cefálicas junto a la boca.",
+        "contrast": "Las prolongaciones cefálicas pueden enrollarse o extenderse; las proporciones del disco y la posición de la boca ayudan a distinguir géneros.",
+        "source": "https://www.fao.org/4/x0170f/x0170f12.pdf"
+      }
     },
     "family:Molidae": {
       "name": "Molidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Molidae",
+        "text": "Familia de peces que incluye los peces luna. Tienen cuerpo alto y comprimido, con aletas dorsal y anal grandes y una parte posterior llamada clavus.",
+        "contrast": "La silueta corta y alta es característica de muchas especies, aunque algunas presentan cuerpo más alargado; el clavus no es una cola típica ahorquillada.",
+        "source": "https://www.fao.org/4/x0170f/x0170f53.pdf"
+      }
     },
     "family:Monograptidae": {
       "name": "Monograptidae",
@@ -2966,11 +3470,23 @@
     },
     "family:Morchellaceae": {
       "name": "Morchellaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Morchellaceae",
+        "text": "Familia de ascomicetos que incluye colmenillas y verpas. Sus fructificaciones varían desde cabezas con alvéolos hasta formas en disco o copa.",
+        "contrast": "Las colmenillas de Morchella muestran una cabeza alveolada; Disciotis presenta una fructificación discoidal o cupuliforme.",
+        "source": "https://www.asturnatura.com/familia/morchellaceae"
+      }
     },
     "family:Motacillidae": {
       "name": "Motacillidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Motacillidae",
+        "text": "Familia de paseriformes que comprende bisbitas y lavanderas. Son aves esbeltas, de pico fino y cola relativamente larga, que suelen buscar insectos en el suelo.",
+        "contrast": "Las lavanderas suelen mover la cola y muestran patrones contrastados; muchos bisbitas presentan tonos pardos y pecho listado.",
+        "source": "https://animaldiversity.org/accounts/Motacillidae/"
+      }
     },
     "family:Mucoraceae": {
       "name": "Mucoraceae",
@@ -2982,11 +3498,23 @@
     },
     "family:Mugilidae": {
       "name": "Mugilidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Mugilidae",
+        "text": "Familia de peces que incluye mújoles y lisas. Muchos tienen cuerpo alargado, cabeza ancha y dos aletas dorsales separadas.",
+        "contrast": "Varias especies frecuentan costas y desembocaduras, pero difieren en sus labios, escamas y rasgos de las aletas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f54.pdf"
+      }
     },
     "family:Mullidae": {
       "name": "Mullidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Mullidae",
+        "text": "Peces de fondo que incluyen los salmonetes. Bajo el mentón presentan dos barbillones gruesos y móviles con los que exploran el sustrato.",
+        "contrast": "Los barbillones pueden replegarse contra la garganta. Las dos aletas dorsales quedan claramente separadas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f55.pdf"
+      }
     },
     "family:Munididae": {
       "name": "Munididae",
@@ -2994,11 +3522,23 @@
     },
     "family:Muraenidae": {
       "name": "Muraenidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Muraenidae",
+        "text": "Peces alargados que incluyen las morenas. Carecen de aletas pectorales y pélvicas y presentan aberturas branquiales pequeñas a los lados de la cabeza.",
+        "contrast": "La posición y la forma de las narinas ayudan a distinguir géneros. En Muraena helena tanto las anteriores como las posteriores forman tubos.",
+        "source": "https://www.fao.org/4/x0170f/x0170f56.pdf"
+      }
     },
     "family:Muricidae": {
       "name": "Muricidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Muricidae",
+        "text": "Familia de gasterópodos marinos que incluye múrices y cañaíllas. Muchas especies tienen concha espiralada con relieves y una abertura prolongada en un canal sifonal.",
+        "contrast": "Las costillas y espinas son muy variables: algunas conchas son más ornamentadas que otras. El canal sifonal también cambia de longitud.",
+        "source": "https://www.asturnatura.com/familia/muricidae"
+      }
     },
     "family:Muridae": {
       "name": "Muridae",
@@ -3047,7 +3587,13 @@
     },
     "family:Myliobatidae": {
       "name": "Myliobatidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Myliobatidae",
+        "text": "Rayas águila con aletas pectorales prolongadas lateralmente. El disco es más ancho que largo y la cabeza sobresale por delante de él.",
+        "contrast": "En la cara inferior, los dientes contiguos forman placas trituradoras. En vista dorsal destaca la separación entre la cabeza y las pectorales.",
+        "source": "https://www.fao.org/4/x0170f/x0170f13.pdf"
+      }
     },
     "family:Myophorellidae": {
       "name": "Myophorellidae",
@@ -3059,7 +3605,13 @@
     },
     "family:Myrmeleontidae": {
       "name": "Myrmeleontidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Myrmeleontidae",
+        "text": "Familia de neurópteros conocidos como hormigas león. Los adultos tienen cuerpo esbelto, alas membranosas y antenas terminadas en maza.",
+        "contrast": "Algunas larvas excavan trampas en arena para capturar presas; otras formas no deben identificarse solo por ese comportamiento.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/megaloptera/family-myrmeleontidae/"
+      }
     },
     "family:Myrtaceae": {
       "name": "Myrtaceae",
@@ -3073,7 +3625,13 @@
     },
     "family:Mytilidae": {
       "name": "Mytilidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Mytilidae",
+        "text": "Familia de bivalvos que incluye mejillones y dátiles de mar. Sus conchas suelen ser alargadas y muchas especies producen un biso para fijarse al sustrato.",
+        "contrast": "Los mejillones suelen vivir sujetos a superficies; algunos parientes, como Lithophaga, viven en cavidades excavadas en roca.",
+        "source": "https://www.fao.org/4/x0169f/x0169f50.pdf"
+      }
     },
     "family:Naididae": {
       "name": "Naididae",
@@ -3131,11 +3689,23 @@
     },
     "family:Nephropidae": {
       "name": "Nephropidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Nephropidae",
+        "text": "Familia de crustáceos decápodos que incluye bogavantes y cigalas. Presentan abdomen desarrollado, rostro anterior y tres primeros pares de patas con pinzas.",
+        "contrast": "El primer par suele ser mucho mayor que los demás; la robustez y forma de esas pinzas difieren entre el bogavante y la cigala.",
+        "source": "https://www.fao.org/4/x0169f/x0169f35.pdf"
+      }
     },
     "family:Nepidae": {
       "name": "Nepidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Nepidae",
+        "text": "Chinches acuáticas depredadoras que sujetan a sus presas con el primer par de patas. Suelen acechar entre plantas sumergidas.",
+        "contrast": "Dos apéndices del extremo abdominal se unen para formar un tubo que alcanza el aire de la superficie mientras el cuerpo permanece bajo el agua.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-nepidae/"
+      }
     },
     "family:Nereididae": {
       "name": "Nereididae",
@@ -3166,7 +3736,13 @@
     },
     "family:Noctuidae": {
       "name": "Noctuidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Noctuidae",
+        "text": "Familia diversa de polillas que incluye muchas noctuas. Sus adultos suelen tener cuerpo robusto y alas anteriores con dibujos discretos.",
+        "contrast": "El color y los hábitos varían entre especies. Las orugas de distintos noctuidos pueden vivir sobre hojas o cerca del suelo.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/family-noctuidae/"
+      }
     },
     "family:Nostocaceae": {
       "name": "Nostocaceae",
@@ -3178,7 +3754,13 @@
     },
     "family:Notonectidae": {
       "name": "Notonectidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Notonectidae",
+        "text": "Familia de chinches acuáticas que incluye Notonecta. Presentan patas posteriores largas y adaptadas a la natación, y aparato bucal perforador.",
+        "contrast": "Nadan habitualmente con el dorso hacia abajo. Son depredadoras, a diferencia de otras chinches acuáticas de aspecto semejante.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-notonectidae/"
+      }
     },
     "family:Nummulitidae": {
       "name": "Nummulitidae",
@@ -3247,7 +3829,13 @@
     },
     "family:Ommastrephidae": {
       "name": "Ommastrephidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ommastrephidae",
+        "text": "Familia de cefalópodos que incluye calamares de cuerpo musculoso, con ocho brazos y dos tentáculos. Los brazos llevan ventosas y las aletas se sitúan en la parte posterior del manto.",
+        "contrast": "El número y la disposición de las ventosas de la maza tentacular ayudan a distinguir géneros; el tamaño y la coloración varían entre especies.",
+        "source": "https://www.fao.org/4/x0169f/x0169f78.pdf"
+      }
     },
     "family:Onagraceae": {
       "name": "Onagraceae",
@@ -3277,7 +3865,13 @@
     },
     "family:Ophioglossaceae": {
       "name": "Ophioglossaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ophioglossaceae",
+        "text": "Familia de helechos terrestres con rizomas que incluye lenguas de serpiente y botriquios. Sus frondes pueden diferenciar una parte estéril y otra que porta los esporangios.",
+        "contrast": "La porción fértil puede tener forma de espiga en Ophioglossum o estar ramificada en Botrychium; sus esporangios no presentan el anillo típico de muchos otros helechos.",
+        "source": "https://www.asturnatura.com/familia/ophioglossaceae"
+      }
     },
     "family:Ophiotomidae": {
       "name": "Ophiotomidae",
@@ -3344,11 +3938,23 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Osmundaceae",
+        "text": "Familia de helechos con rizomas y frondes que pueden ser grandes. Sus esporangios se encuentran sobre partes fértiles de la fronde y no forman los soros típicos de muchos otros helechos.",
+        "contrast": "En Osmunda regalis la parte fértil de algunas frondes forma una estructura ramificada; la disposición de las partes fértiles varía dentro de la familia.",
+        "source": "https://www.asturnatura.com/clase/filicopsida"
       }
     },
     "family:Ostreidae": {
       "name": "Ostreidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ostreidae",
+        "text": "Familia de bivalvos que incluye las ostras verdaderas. Sus valvas suelen ser desiguales y la inferior queda fijada al sustrato.",
+        "contrast": "La forma de la concha puede variar por el crecimiento y la superficie de fijación; no todas las ostras presentan el mismo contorno.",
+        "source": "https://www.fao.org/4/x0169f/x0169f51.pdf"
+      }
     },
     "family:Otididae": {
       "name": "Otididae",
@@ -3374,7 +3980,13 @@
     },
     "family:Oxynotidae": {
       "name": "Oxynotidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Oxynotidae",
+        "text": "Tiburones de cuerpo grueso y alto, con sección transversal aproximadamente triangular. Las dos aletas dorsales son prominentes y llevan espinas.",
+        "contrast": "En el cerdo marino, Oxynotus centrina, se aprecia un pliegue longitudinal a cada lado del vientre, entre las aletas pectorales y las pélvicas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f06.pdf"
+      }
     },
     "family:Paeoniaceae": {
       "name": "Paeoniaceae",
@@ -3392,11 +4004,23 @@
     },
     "family:Palaemonidae": {
       "name": "Palaemonidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Palaemonidae",
+        "text": "Familia de crustáceos decápodos que incluye muchos camarones. Tienen cuerpo alargado, abdomen articulado y un rostro que sobresale de la parte anterior del caparazón.",
+        "contrast": "En muchos palaemónidos las primeras patas llevan pinzas pequeñas; la forma del rostro y el tamaño de las pinzas varían entre géneros.",
+        "source": "https://www.fao.org/4/x0169f/x0169f29.pdf"
+      }
     },
     "family:Palinuridae": {
       "name": "Palinuridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Palinuridae",
+        "text": "Familia de crustáceos decápodos que incluye langostas. Suelen tener caparazón espinoso, antenas largas y abdomen musculoso.",
+        "contrast": "A diferencia de los bogavantes, no presentan un primer par de pinzas grandes; algunas hembras poseen pequeñas pinzas en el último par de patas.",
+        "source": "https://www.fao.org/4/x0169f/x0169f35.pdf"
+      }
     },
     "family:Pandionidae": {
       "name": "Pandionidae",
@@ -3488,7 +4112,13 @@
     },
     "family:Passeridae": {
       "name": "Passeridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Passeridae",
+        "text": "Familia de paseriformes que incluye gorriones del Viejo Mundo y afines. Muchas especies son pequeñas y robustas, con pico corto y fuerte para aprovechar semillas.",
+        "contrast": "Su aspecto puede recordar al de otros granívoros de pico cónico; el plumaje y el canto ayudan a diferenciar especies.",
+        "source": "https://animaldiversity.org/accounts/Passeridae/"
+      }
     },
     "family:Passifloraceae": {
       "name": "Passifloraceae",
@@ -3502,7 +4132,13 @@
     },
     "family:Patellidae": {
       "name": "Patellidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Patellidae",
+        "text": "Familia de gasterópodos marinos que incluye lapas con concha no enrollada, generalmente cónica. Se adhieren al sustrato con un pie muscular amplio.",
+        "contrast": "La altura, el contorno y las costillas de la concha varían entre especies; existen otros gasterópodos con forma de lapa que pertenecen a familias diferentes.",
+        "source": "https://www.asturnatura.com/familia/patellidae"
+      }
     },
     "family:Pectinidae": {
       "name": "Pectinidae",
@@ -3517,6 +4153,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Pectinidae",
+        "text": "Familia de bivalvos que incluye vieiras y zamburiñas. Sus conchas suelen tener contorno en abanico, relieves radiales y expansiones laterales llamadas orejas.",
+        "contrast": "Las valvas pueden diferir en convexidad, color y escultura. Algunas especies nadan cerrándolas rápidamente y otras permanecen fijadas o sobre el fondo.",
+        "source": "https://www.fao.org/4/x0169f/x0169f52.pdf"
       }
     },
     "family:Pediculidae": {
@@ -3576,7 +4218,7 @@
       "guide": {
         "name": "Pentatomidae",
         "text": "Familia de chinches terrestres que incluye numerosas chinches de las plantas. Suelen tener cuerpo ancho y un escudete triangular visible en el dorso.",
-        "contrast": "Muchas especies producen secreciones defensivas olorosas; la forma de escudo y la coloración por sí solas no identifican todas las especies.",
+        "contrast": "Además del escudete, se pueden observar con lupa los cinco segmentos de las antenas y, habitualmente, tres segmentos en cada tarso.",
         "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-pentatomidae/"
       }
     },
@@ -3606,7 +4248,13 @@
     },
     "family:Phallaceae": {
       "name": "Phallaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Phallaceae",
+        "text": "Familia de hongos cuyas fructificaciones pasan por una fase inicial semejante a un huevo. Al madurar emerge una estructura que expone la masa fértil.",
+        "contrast": "En muchas especies la masa fértil produce un olor intenso que atrae insectos, los cuales contribuyen a dispersar las esporas.",
+        "source": "https://www.asturnatura.com/familia/phallaceae"
+      }
     },
     "family:Pharidae": {
       "name": "Pharidae",
@@ -3672,7 +4320,13 @@
     },
     "family:Picidae": {
       "name": "Picidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Picidae",
+        "text": "Familia de aves que incluye picos y pájaros carpinteros. Muchas especies trepan por troncos y utilizan el pico para buscar alimento o excavar cavidades.",
+        "contrast": "En muchos carpinteros las plumas rígidas de la cola ayudan a apoyarse al trepar; no todos los miembros de la familia tienen hábitos idénticos.",
+        "source": "https://www.asturnatura.com/familia/picidae"
+      }
     },
     "family:Pieridae": {
       "name": "Pieridae",
@@ -3697,11 +4351,23 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Pinaceae",
+        "text": "Coníferas resinosas de hojas aciculares. Las acículas pueden insertarse por separado o en grupos sobre brotes cortos.",
+        "contrast": "En la piña, cada escama fértil lleva dos óvulos en la cara que mira al eje y tiene una bráctea en su base.",
+        "source": "https://www.asturnatura.com/familia/pinaceae"
       }
     },
     "family:Pinnidae": {
       "name": "Pinnidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Pinnidae",
+        "text": "Familia de bivalvos que incluye las nacras. Muchas especies tienen una concha grande y alargada, estrecha en un extremo y más ancha en el otro.",
+        "contrast": "A menudo permanecen parcialmente enterradas y se sujetan mediante biso; la forma y la ornamentación de las valvas varían entre especies.",
+        "source": "https://www.fao.org/4/x0169f/x0169f53.pdf"
+      }
     },
     "family:Piperaceae": {
       "name": "Piperaceae",
@@ -3726,6 +4392,12 @@
           }
         ],
         "reviewedAt": "2026-10-26"
+      },
+      "guide": {
+        "name": "Pipidae",
+        "text": "Familia de ranas acuáticas con pies palmeados y sistema de línea lateral. Los adultos carecen de lengua y presentan adaptaciones para percibir sonidos bajo el agua.",
+        "contrast": "En Pipa los huevos se desarrollan en la piel dorsal de la hembra; otros géneros los depositan en el agua.",
+        "source": "https://animaldiversity.org/accounts/Pipidae/"
       }
     },
     "family:Pisauridae": {
@@ -3792,7 +4464,13 @@
     },
     "family:Pleuronectidae": {
       "name": "Pleuronectidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Pleuronectidae",
+        "text": "Familia de peces planos que incluye platijas y fletanes. Los adultos suelen tener los dos ojos en el lado derecho del cuerpo y viven asociados al fondo.",
+        "contrast": "La cara ocular y la ciega suelen tener colores distintos; hay excepciones individuales a la posición habitual de los ojos.",
+        "source": "https://www.fao.org/4/x0170f/x0170f60.pdf"
+      }
     },
     "family:Pleurotaceae": {
       "name": "Pleurotaceae",
@@ -3890,6 +4568,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Polypodiaceae",
+        "text": "Familia de helechos perennes con rizomas y frondes. En muchos de sus miembros los esporangios aparecen en soros en el envés y carecen de indusio.",
+        "contrast": "Los polipodios suelen mostrar soros redondeados y desnudos; su posición y la forma de la fronde varían en el conjunto de la familia.",
+        "source": "https://www.asturnatura.com/familia/polypodiaceae"
       }
     },
     "family:Polyporaceae": {
@@ -4013,7 +4697,13 @@
     },
     "family:Psilotaceae": {
       "name": "Psilotaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Psilotaceae",
+        "text": "Helechos que incluyen Psilotum y Tmesipteris. Carecen de raíces verdaderas y sus esporangios aparecen unidos en estructuras llamadas sinangios.",
+        "contrast": "En Psilotum el sinangio suele tener tres compartimentos. En Tmesipteris tiene dos y se sitúa junto a una hoja fértil bifurcada.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Psychrolutidae": {
       "name": "Psychrolutidae",
@@ -4032,6 +4722,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Pteridaceae",
+        "text": "Familia diversa de helechos que incluye Adiantum y Pteris. Tienen frondes de formas variadas y producen esporas en esporangios agrupados o distribuidos sobre la lámina.",
+        "contrast": "En Adiantum y Pteris el borde de la fronde puede doblarse y proteger los esporangios como un falso indusio; este carácter no debe atribuirse sin más a toda la familia.",
+        "source": "https://www.asturnatura.com/orden/polypodiales"
       }
     },
     "family:Pteriidae": {
@@ -4072,7 +4768,13 @@
     },
     "family:Rajidae": {
       "name": "Rajidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Rajidae",
+        "text": "Familia de rayas con cuerpo aplanado y aletas pectorales anchas que forman un disco. Las hendiduras branquiales se encuentran en la cara inferior.",
+        "contrast": "Muchas especies ponen huevos en cápsulas córneas; la forma del disco y la disposición de espinas ayudan a diferenciar las rayas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f14.pdf"
+      }
     },
     "family:Rallidae": {
       "name": "Rallidae",
@@ -4119,7 +4821,13 @@
     },
     "family:Reduviidae": {
       "name": "Reduviidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Reduviidae",
+        "text": "Chinches de cabeza generalmente alargada y estrecha detrás de los ojos. La mayoría captura otros artrópodos con un pico articulado de tres segmentos.",
+        "contrast": "En reposo, el pico encaja en un surco en la cara inferior del tórax, entre las patas delanteras.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-reduviidae-2/"
+      }
     },
     "family:Regulidae": {
       "name": "Regulidae",
@@ -4240,7 +4948,13 @@
     },
     "family:Russulaceae": {
       "name": "Russulaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Russulaceae",
+        "text": "Familia que incluye rúsulas y lactarios. En estos géneros, la carne se rompe con facilidad por la presencia de células redondeadas en su tejido.",
+        "contrast": "Los lactarios segregan látex al cortarlos, mientras que las rúsulas no presentan ese rasgo.",
+        "source": "https://www.asturnatura.com/familia/russulaceae"
+      }
     },
     "family:Rutaceae": {
       "name": "Rutaceae",
@@ -4297,7 +5011,13 @@
     },
     "family:Salmonidae": {
       "name": "Salmonidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Salmonidae",
+        "text": "Familia de peces que incluye salmones y truchas. La mayoría presenta una pequeña aleta adiposa detrás de la dorsal principal.",
+        "contrast": "Algunas especies migran entre agua dulce y mar, mientras otras permanecen en aguas continentales; la presencia de aleta adiposa no es exclusiva de la familia.",
+        "source": "https://www.fao.org/4/x0170f/x0170f61.pdf"
+      }
     },
     "family:Salticidae": {
       "name": "Salticidae",
@@ -4305,11 +5025,23 @@
     },
     "family:Salviniaceae": {
       "name": "Salviniaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Salviniaceae",
+        "text": "Helechos flotantes que incluyen Azolla y Salvinia. Producen microsporas y megasporas en estructuras reproductoras especializadas.",
+        "contrast": "En Salvinia, dos hojas de cada verticilo flotan y una tercera, muy dividida, cuelga bajo el agua y parece una raíz.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Santalaceae": {
       "name": "Santalaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Santalaceae",
+        "text": "Familia que incluye los sándalos y numerosas plantas hemiparásitas. Estas forman conexiones con el hospedador y conservan tejido fotosintético.",
+        "contrast": "En Santalum la conexión se establece a través de las raíces. La planta puede tener aspecto de árbol independiente aunque obtenga recursos de otra planta.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/santalalesweb2.htm"
+      }
     },
     "family:Sapindaceae": {
       "name": "Sapindaceae",
@@ -4370,7 +5102,7 @@
       "rank": "family",
       "guide": {
         "name": "Saxifragaceae",
-        "text": "Familia principalmente herbácea que incluye las saxífragas. Sus flores tienen habitualmente cinco piezas y diez estambres, y el gineceo suele estar formado por dos carpelos.",
+        "text": "Familia principalmente herbácea que incluye las saxífragas. Sus flores tienen habitualmente cinco sépalos, cinco pétalos y diez estambres, y el gineceo suele estar formado por dos carpelos.",
         "contrast": "El ovario puede variar de súpero a ínfero; muchas saxífragas forman rosetas, pero esa forma de crecimiento no es exclusiva de la familia.",
         "source": "https://www.mobot.org/MOBOT/research/APweb/orders/saxifragalesweb.htm"
       }
@@ -4414,7 +5146,13 @@
     },
     "family:Scoliidae": {
       "name": "Scoliidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scoliidae",
+        "text": "Avispas de cuerpo piloso, con frecuencia oscuras y con manchas o bandas amarillas en el abdomen. Los adultos visitan flores para tomar néctar.",
+        "contrast": "Las alas presentan finas arrugas longitudinales. Las larvas se desarrollan como parasitoides sobre larvas de escarabajos escarabeidos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hymenoptera/family-scoliidae/"
+      }
     },
     "family:Scolopacidae": {
       "name": "Scolopacidae",
@@ -4426,11 +5164,23 @@
     },
     "family:Scombridae": {
       "name": "Scombridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scombridae",
+        "text": "Familia de peces marinos que incluye caballas, bonitos y atunes. Tienen cuerpo generalmente fusiforme, cola ahorquillada y pequeñas pínulas detrás de las aletas dorsal y anal.",
+        "contrast": "La forma y el tamaño varían desde caballas hasta grandes atunes; las pínulas ayudan a distinguirlos de muchos otros peces de cuerpo fusiforme.",
+        "source": "https://www.fao.org/4/x0170f/x0170f64.pdf"
+      }
     },
     "family:Scophthalmidae": {
       "name": "Scophthalmidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scophthalmidae",
+        "text": "Familia de peces planos que incluye rodaballos, rémoles y gallos. Los adultos tienen por lo general los ojos en el lado izquierdo y una boca relativamente grande.",
+        "contrast": "Su lado ocular suele estar pigmentado y el lado ciego es más claro; el contorno y la textura de la piel varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f66.pdf"
+      }
     },
     "family:Scorpaenidae": {
       "name": "Scorpaenidae",
@@ -4457,11 +5207,23 @@
     },
     "family:Scyliorhinidae": {
       "name": "Scyliorhinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scyliorhinidae",
+        "text": "Familia de tiburones que incluye pintarrojas. Tienen cuerpo alargado, ojos de forma variable y dos aletas dorsales situadas hacia la parte posterior.",
+        "contrast": "Muchas especies presentan manchas o dibujos sobre la piel y ponen huevos en cápsulas; el patrón y el tamaño varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f07.pdf"
+      }
     },
     "family:Scyllaridae": {
       "name": "Scyllaridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scyllaridae",
+        "text": "Familia de crustáceos decápodos que incluye cigarras de mar. Tienen cuerpo aplanado y antenas cortas y anchas transformadas en placas.",
+        "contrast": "Sus antenas en forma de pala las distinguen de las langostas con antenas largas; el relieve del caparazón varía entre especies.",
+        "source": "https://www.fao.org/4/x0169f/x0169f36.pdf"
+      }
     },
     "family:Scytosiphonaceae": {
       "name": "Scytosiphonaceae",
@@ -4469,15 +5231,33 @@
     },
     "family:Selaginellaceae": {
       "name": "Selaginellaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Selaginellaceae",
+        "text": "Licófitas de tallos ramificados y hojas pequeñas, cada una con un solo nervio. Los esporangios se asocian a hojas fértiles, generalmente agrupadas en estróbilos.",
+        "contrast": "Producen dos clases de esporas de distinto tamaño. Esto permite separarlas de los licopodios que producen una sola clase.",
+        "source": "https://www.mobot.org/MOBOT/research/APWeb/orders/Sporing.html"
+      }
     },
     "family:Sepiidae": {
       "name": "Sepiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sepiidae",
+        "text": "Familia de cefalópodos que incluye las sepias. Tienen cuerpo aplanado, aletas laterales y una concha interna calcificada conocida como sepión o jibia.",
+        "contrast": "El sepión es una estructura interna, no la concha externa de un bivalvo. Las sepias también presentan brazos y tentáculos alrededor de la boca.",
+        "source": "https://www.asturnatura.com/familia/sepiidae"
+      }
     },
     "family:Sepiolidae": {
       "name": "Sepiolidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sepiolidae",
+        "text": "Familia de cefalópodos que incluye las sepíolas. Muchas tienen cuerpo corto y redondeado, aletas laterales y una concha interna muy reducida o ausente.",
+        "contrast": "Se diferencian de las sepias por su forma y por no presentar el gran sepión calcificado; sus hábitos y tamaño varían según el grupo.",
+        "source": "https://www.fao.org/4/x0169f/x0169f75.pdf"
+      }
     },
     "family:Serpulidae": {
       "name": "Serpulidae",
@@ -4485,7 +5265,13 @@
     },
     "family:Sesiidae": {
       "name": "Sesiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sesiidae",
+        "text": "Polillas de actividad habitualmente diurna. Muchas presentan zonas transparentes en las alas y un aspecto que recuerda al de las avispas.",
+        "contrast": "El parecido se observa en el adulto. Las orugas de diversas especies viven dentro de los tejidos de plantas leñosas o herbáceas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/"
+      }
     },
     "family:Sigillariaceae": {
       "name": "Sigillariaceae",
@@ -4493,7 +5279,13 @@
     },
     "family:Simaroubaceae": {
       "name": "Simaroubaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Simaroubaceae",
+        "text": "Árboles y arbustos entre los que se encuentra el ailanto. Son frecuentes las hojas pinnadas y las flores pequeñas reunidas en grupos ramificados.",
+        "contrast": "En Ailanthus se forman frutos alados. En otros géneros de la familia los frutos son carnosos.",
+        "source": "https://www.mobot.org/mobot/research/apweb/orders/sapindalesweb.htm"
+      }
     },
     "family:Siphoniidae": {
       "name": "Siphoniidae",
@@ -4513,7 +5305,13 @@
     },
     "family:Smilacaceae": {
       "name": "Smilacaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Smilacaceae",
+        "text": "Familia que incluye las zarzaparrillas. Muchas son trepadoras con hojas simples en las que destacan varios nervios principales unidos por venas transversales.",
+        "contrast": "La nerviación forma una red visible. En la flor se reconocen seis tépalos dispuestos en dos series.",
+        "source": "https://www.asturnatura.com/familia/smilacaceae"
+      }
     },
     "family:Solanaceae": {
       "name": "Solanaceae",
@@ -4531,7 +5329,7 @@
       },
       "guide": {
         "name": "Solanaceae",
-        "text": "Familia de plantas con hojas generalmente alternas y flores que suelen presentar cinco piezas por verticilo. Los pétalos forman una corola soldada.",
+        "text": "Familia de plantas con hojas generalmente alternas y flores que suelen presentar cinco sépalos, cinco pétalos y cinco estambres. Los pétalos forman una corola soldada.",
         "contrast": "El fruto puede ser una baya o una cápsula. Comparar flores y frutos para distinguir sus géneros.",
         "source": "https://www.mobot.org/mobot/research/apweb/orders/solanalesweb.htm"
       }
@@ -4542,7 +5340,13 @@
     },
     "family:Soleidae": {
       "name": "Soleidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Soleidae",
+        "text": "Familia de peces planos que incluye numerosos lenguados. Sus adultos tienen el cuerpo comprimido y ambos ojos normalmente en el lado derecho.",
+        "contrast": "La boca suele ser pequeña y asimétrica; la forma del cuerpo y la disposición de las aletas ayudan a distinguirlos de otros peces planos.",
+        "source": "https://www.fao.org/4/x0170f/x0170f74.pdf"
+      }
     },
     "family:Solenidae": {
       "name": "Solenidae",
@@ -4558,7 +5362,13 @@
     },
     "family:Sparidae": {
       "name": "Sparidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sparidae",
+        "text": "Familia de peces marinos que incluye doradas, sargos y pageles. Muchos tienen cuerpo comprimido lateralmente y una aleta dorsal con radios espinosos y blandos.",
+        "contrast": "La dentición varía entre especies, con dientes adaptados a capturar o triturar distintos alimentos; el color y las bandas también son variables.",
+        "source": "https://www.fao.org/4/x0170f/x0170f77.pdf"
+      }
     },
     "family:Spatangidae": {
       "name": "Spatangidae",
@@ -4581,15 +5391,33 @@
     },
     "family:Sphingidae": {
       "name": "Sphingidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sphingidae",
+        "text": "Familia de polillas conocidas como esfinges. Muchas tienen cuerpo robusto y alas anteriores largas y estrechas, adaptadas a un vuelo rápido.",
+        "contrast": "Algunas especies permanecen suspendidas ante flores mientras se alimentan; las orugas de numerosas esfinges presentan una prolongación posterior.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/family-sphingidae/"
+      }
     },
     "family:Sphyraenidae": {
       "name": "Sphyraenidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sphyraenidae",
+        "text": "Las barracudas tienen cuerpo alargado, hocico puntiagudo y boca grande con dientes semejantes a colmillos. La mandíbula inferior sobresale por delante de la superior.",
+        "contrast": "Las dos aletas dorsales están muy separadas. La primera lleva espinas y la segunda queda frente a la anal.",
+        "source": "https://www.fao.org/4/x0170f/x0170f82.pdf"
+      }
     },
     "family:Sphyrnidae": {
       "name": "Sphyrnidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sphyrnidae",
+        "text": "Tiburones martillo. La parte anterior de la cabeza se ensancha hacia ambos lados y los ojos quedan situados en los extremos de esas prolongaciones.",
+        "contrast": "El contorno del borde delantero de la cabeza y sus escotaduras permiten comparar especies incluso cuando la coloración es parecida.",
+        "source": "https://www.fao.org/4/x0170f/x0170f07.pdf"
+      }
     },
     "family:Spiriferidae": {
       "name": "Spiriferidae",
@@ -4613,7 +5441,13 @@
     },
     "family:Squatinidae": {
       "name": "Squatinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Squatinidae",
+        "text": "Tiburones ángel o angelotes, de cuerpo aplanado y aletas pectorales anchas. Los ojos y los espiráculos se abren en la parte superior de la cabeza.",
+        "contrast": "El borde anterior de las pectorales queda libre junto a la cabeza. Esa separación ayuda a distinguir un angelote de una raya vista desde arriba.",
+        "source": "https://www.fao.org/4/x0170f/x0170f09.pdf"
+      }
     },
     "family:Squillidae": {
       "name": "Squillidae",
@@ -4621,7 +5455,13 @@
     },
     "family:Staphylinidae": {
       "name": "Staphylinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Staphylinidae",
+        "text": "Escarabajos en su mayoría alargados, con élitros tan cortos que dejan al descubierto varios segmentos abdominales. Las alas posteriores se pliegan bajo los élitros.",
+        "contrast": "Su silueta puede recordar a una tijereta. El extremo del abdomen carece de las pinzas características de las tijeretas adultas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-staphylinidae/"
+      }
     },
     "family:Staphylococcaceae": {
       "name": "Staphylococcaceae",
@@ -4709,11 +5549,23 @@
     },
     "family:Syrphidae": {
       "name": "Syrphidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Syrphidae",
+        "text": "Familia de moscas que incluye muchos sírfidos visitantes de flores. Algunas especies imitan la coloración de abejas o avispas y pueden permanecer suspendidas en vuelo.",
+        "contrast": "Como otros dípteros, los adultos tienen un solo par de alas funcionales. Sus larvas son variadas: algunas cazan pulgones y otras viven en materia en descomposición.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-syrphidae/"
+      }
     },
     "family:Tabanidae": {
       "name": "Tabanidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tabanidae",
+        "text": "Dípteros de cuerpo robusto que incluyen los tábanos. Los grandes ojos compuestos ocupan buena parte de la cabeza y pueden mostrar colores vivos.",
+        "contrast": "Cerca de la punta del ala dos ramas de la vena radial divergen en forma de Y. El tercer segmento antenal es alargado y presenta anillos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-tabanidae/"
+      }
     },
     "family:Tabellariaceae": {
       "name": "Tabellariaceae",
@@ -4780,6 +5632,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Taxaceae",
+        "text": "Coníferas que incluyen los tejos. En Taxus, las hojas son planas y estrechas y las semillas se desarrollan individualmente.",
+        "contrast": "En el tejo, el arilo es una envoltura carnosa abierta por el extremo que deja ver parte de la semilla.",
+        "source": "https://www.mobot.org/MOBOT/research/apweb/orders/cupressalesweb.html"
       }
     },
     "family:Tellinidae": {
@@ -4803,6 +5661,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Tenebrionidae",
+        "text": "Familia de escarabajos que incluye numerosas formas oscuras adaptadas a medios áridos. Algunas especies también viven en granos almacenados.",
+        "contrast": "Un rasgo más informativo que el color es el número habitual de segmentos de los tarsos, cinco en las patas anteriores y medias y cuatro en las posteriores.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-tenebrionidae/"
       }
     },
     "family:Tentaculitidae": {
@@ -4831,7 +5695,13 @@
     },
     "family:Testudinidae": {
       "name": "Testudinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Testudinidae",
+        "text": "Familia de tortugas terrestres con patas robustas, pies cortos sin membranas y caparazón generalmente abombado. La mayoría consume principalmente plantas.",
+        "contrast": "Frente a las tortugas marinas, tienen extremidades adaptadas a desplazarse por tierra en vez de aletas para nadar.",
+        "source": "https://animaldiversity.org/accounts/Testudinidae/"
+      }
     },
     "family:Tethyidae": {
       "name": "Tethyidae",
@@ -4839,7 +5709,13 @@
     },
     "family:Tetraodontidae": {
       "name": "Tetraodontidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tetraodontidae",
+        "text": "Familia que incluye peces globo, capaces en muchas especies de hinchar el cuerpo. Sus dientes forman placas resistentes y carecen de aletas pélvicas.",
+        "contrast": "La forma y los colores varían entre especies; la capacidad de inflarse también aparece en otros peces de grupos próximos.",
+        "source": "https://www.fao.org/4/ad468e/ad468eNB.pdf"
+      }
     },
     "family:Tettigoniidae": {
       "name": "Tettigoniidae",
@@ -4864,7 +5740,13 @@
     },
     "family:Theaceae": {
       "name": "Theaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Theaceae",
+        "text": "Árboles y arbustos como las camelias, generalmente con hojas alternas, simples y de consistencia coriácea. Las flores suelen presentar numerosos estambres.",
+        "contrast": "Al examinar la flor se distinguen los pocos pétalos anchos de los numerosos filamentos que sostienen las anteras.",
+        "source": "https://www.asturnatura.com/familia/theaceae"
+      }
     },
     "family:Thecosmiliidae": {
       "name": "Thecosmiliidae",
@@ -4895,7 +5777,13 @@
     },
     "family:Threskiornithidae": {
       "name": "Threskiornithidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Threskiornithidae",
+        "text": "Familia de aves zancudas que incluye ibis y espátulas. Tienen patas largas y buscan alimento en zonas húmedas o en suelos blandos.",
+        "contrast": "El pico es largo y curvado en muchos ibis, mientras que en las espátulas se ensancha hacia el extremo.",
+        "source": "https://www.asturnatura.com/orden/ciconiiformes"
+      }
     },
     "family:Thymelaeaceae": {
       "name": "Thymelaeaceae",
@@ -4913,15 +5801,33 @@
     },
     "family:Tineidae": {
       "name": "Tineidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tineidae",
+        "text": "Familia de pequeñas polillas que incluye las polillas de la ropa. Las larvas de algunas especies aprovechan fibras de origen animal.",
+        "contrast": "En la polilla portaestuche, la larva lleva una cubierta que construye a su alrededor. Este comportamiento solo caracteriza a parte de la familia.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/"
+      }
     },
     "family:Tingidae": {
       "name": "Tingidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tingidae",
+        "text": "Chinches fitófagas que suelen alimentarse en el envés de las hojas. El pronoto y las alas anteriores de los adultos forman una trama con aspecto de encaje.",
+        "contrast": "Las ninfas suelen ser oscuras y llevar espinas dorsales. El dibujo reticulado se aprecia mejor en el adulto.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-tingidae/"
+      }
     },
     "family:Tipulidae": {
       "name": "Tipulidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tipulidae",
+        "text": "Dípteros de patas muy largas y frágiles, frecuentes en lugares húmedos. Detrás de las alas se aprecian los balancines alargados.",
+        "contrast": "Vista desde arriba, una sutura en forma de V cruza el tórax. Es un rasgo más preciso que la semejanza superficial con un mosquito.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-tipulidae/"
+      }
     },
     "family:Tonicellidae": {
       "name": "Tonicellidae",
@@ -4933,11 +5839,23 @@
     },
     "family:Torpedinidae": {
       "name": "Torpedinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Torpedinidae",
+        "text": "Familia de rayas eléctricas con disco corporal ancho y grueso. Presentan órganos eléctricos a ambos lados de la cabeza.",
+        "contrast": "La forma redondeada y las descargas eléctricas ayudan a reconocerlas; se distinguen de muchas rayas de disco más fino y cola alargada.",
+        "source": "https://www.fao.org/4/x0170f/x0170f16.pdf"
+      }
     },
     "family:Tortricidae": {
       "name": "Tortricidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tortricidae",
+        "text": "Familia de polillas cuyas orugas se alimentan en hojas, tallos o frutos. Incluye la carpocapsa, que se desarrolla en el interior de frutos como la manzana.",
+        "contrast": "El lugar de alimentación varía entre especies. Las que viven en frutos pueden pasar inadvertidas desde el exterior.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/"
+      }
     },
     "family:Toxasteridae": {
       "name": "Toxasteridae",
@@ -4953,7 +5871,13 @@
     },
     "family:Trachinidae": {
       "name": "Trachinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Trachinidae",
+        "text": "Peces de fondo que incluyen los peces araña. Tienen ojos altos en la cabeza, boca oblicua y dos dorsales, la primera corta y espinosa.",
+        "contrast": "La segunda dorsal y la anal son largas. En el opérculo destaca una espina dirigida hacia atrás.",
+        "source": "https://www.fao.org/4/x0170f/x0170f83.pdf"
+      }
     },
     "family:Trachinotidae": {
       "name": "Trachinotidae",
@@ -4965,7 +5889,13 @@
     },
     "family:Triakidae": {
       "name": "Triakidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Triakidae",
+        "text": "Familia de tiburones que incluye las musolas y el cazón. Sus miembros tienen cuerpo alargado, dos aletas dorsales y una aleta anal.",
+        "contrast": "En Mustelus los dientes suelen formar superficies de trituración, mientras Galeorhinus presenta dientes con cúspides cortantes.",
+        "source": "https://www.fao.org/4/x0170f/x0170f10.pdf"
+      }
     },
     "family:Trichinellidae": {
       "name": "Trichinellidae",
@@ -4984,11 +5914,23 @@
     },
     "family:Trichiuridae": {
       "name": "Trichiuridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Trichiuridae",
+        "text": "Peces sable de cuerpo muy alargado y comprimido, con dorsal larga y dientes fuertes. Muchas especies presentan flancos plateados y sin escamas.",
+        "contrast": "En Lepidopus queda una pequeña aleta caudal ahorquillada. En Trichiurus el cuerpo termina en punta y carece de esa aleta.",
+        "source": "https://www.fao.org/4/x0170f/x0170f84.pdf"
+      }
     },
     "family:Triglidae": {
       "name": "Triglidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Triglidae",
+        "text": "Familia de peces marinos que incluye rubios y perlones. Tienen cabeza con placas óseas y radios anteriores de las aletas pectorales separados del resto.",
+        "contrast": "Los radios libres pueden apoyarse en el fondo y explorar el sustrato; el tamaño y el dibujo de las aletas varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f85.pdf"
+      }
     },
     "family:Trigoniidae": {
       "name": "Trigoniidae",
@@ -5011,7 +5953,13 @@
     },
     "family:Trochidae": {
       "name": "Trochidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Trochidae",
+        "text": "Familia de gasterópodos marinos con concha generalmente cónica o piramidal y enrollada en espiral. Poseen opérculo y, en muchas especies, tentáculos a los lados del pie.",
+        "contrast": "La concha de tipo cónico aparece también en otras familias, por lo que conviene observar la abertura, el opérculo y la anatomía para identificarlos.",
+        "source": "https://www.asturnatura.com/familia/trochidae"
+      }
     },
     "family:Troglodytidae": {
       "name": "Troglodytidae",
@@ -5053,7 +6001,13 @@
     },
     "family:Tytonidae": {
       "name": "Tytonidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tytonidae",
+        "text": "Familia de rapaces nocturnas que incluye lechuzas y afines. Presentan disco facial acorazonado, patas relativamente largas y garras desarrolladas.",
+        "contrast": "Su disco facial suele diferir del más redondeado de muchos búhos de la familia Strigidae.",
+        "source": "https://animaldiversity.org/accounts/Tytonidae/"
+      }
     },
     "family:Ulmaceae": {
       "name": "Ulmaceae",
@@ -5123,11 +6077,23 @@
     },
     "family:Veneridae": {
       "name": "Veneridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Veneridae",
+        "text": "Familia de bivalvos que incluye numerosas almejas. Su concha suele ser sólida y presenta una charnela con dientes bien desarrollados.",
+        "contrast": "La forma y el relieve de las valvas varían entre especies; pueden presentar líneas concéntricas y, en algunas, costillas radiales.",
+        "source": "https://www.fao.org/4/x0169f/x0169f57.pdf"
+      }
     },
     "family:Verbenaceae": {
       "name": "Verbenaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Verbenaceae",
+        "text": "Familia de hierbas, arbustos y árboles con hojas a menudo opuestas. Son frecuentes las flores de simetría bilateral agrupadas en espigas o cabezuelas.",
+        "contrast": "En muchas verbenas la corola forma un tubo estrecho que se abre en lóbulos. La disposición de las flores ayuda a reconocer la inflorescencia.",
+        "source": "https://www.mobot.org/mobot/research/apweb/orders/studentthree.html"
+      }
     },
     "family:Vermetidae": {
       "name": "Vermetidae",
@@ -5202,7 +6168,13 @@
     },
     "family:Xanthidae": {
       "name": "Xanthidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Xanthidae",
+        "text": "Familia de cangrejos marinos generalmente de cuerpo compacto y caparazón más ancho que largo. Presentan cinco pares de patas, el primero terminado en pinzas.",
+        "contrast": "La forma del borde del caparazón y de las pinzas varía entre géneros; el aspecto robusto no identifica por sí solo a la familia.",
+        "source": "https://www.fao.org/4/x0169f/x0169f42.pdf"
+      }
     },
     "family:Xiphiidae": {
       "name": "Xiphiidae",
@@ -5217,6 +6189,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Xiphiidae",
+        "text": "Familia representada hoy por el pez espada, Xiphias gladius. Su rostro largo y aplanado nace de la mandíbula superior.",
+        "contrast": "El adulto carece de aletas pélvicas y de dientes funcionales. La dentición diminuta de los juveniles desaparece durante el crecimiento.",
+        "source": "https://www.fao.org/4/x0170f/x0170f86.pdf"
       }
     },
     "family:Xylariaceae": {
@@ -5225,7 +6203,13 @@
     },
     "family:Zeidae": {
       "name": "Zeidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Zeidae",
+        "text": "Familia que incluye el pez de San Pedro. El cuerpo es alto y muy comprimido lateralmente, y la boca puede proyectarse hacia delante.",
+        "contrast": "En Zeus faber destacan una mancha oscura en cada flanco y las prolongaciones filamentosas de la primera dorsal.",
+        "source": "https://www.fao.org/4/x0170f/x0170f86.pdf"
+      }
     },
     "family:Zygaenidae": {
       "name": "Zygaenidae",
