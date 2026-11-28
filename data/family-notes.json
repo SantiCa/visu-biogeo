@@ -2548,7 +2548,13 @@
     },
     "family:Labridae": {
       "name": "Labridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Labridae",
+        "text": "Familia de peces marinos que incluye lábridos y doncellas. Muchas especies tienen labios desarrollados, dientes visibles y colores variados.",
+        "contrast": "La coloración puede cambiar con la edad o el sexo; algunas especies también cambian de sexo durante su vida.",
+        "source": "https://www.fao.org/4/x0170f/x0170f47.pdf"
+      }
     },
     "family:Lacertidae": {
       "name": "Lacertidae",
@@ -2581,7 +2587,13 @@
     },
     "family:Lamnidae": {
       "name": "Lamnidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Lamnidae",
+        "text": "Familia de tiburones que incluye el tiburón blanco, los marrajos y el cailón. Tienen cuerpo fusiforme, cinco hendiduras branquiales a cada lado y una cola con dos lóbulos bien desarrollados.",
+        "contrast": "Los lamnidos son nadadores activos; el tamaño, la forma de los dientes y la coloración permiten diferenciar sus especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f05.pdf"
+      }
     },
     "family:Lampridae": {
       "name": "Lampridae",
@@ -2778,7 +2790,13 @@
     },
     "family:Lophiidae": {
       "name": "Lophiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Lophiidae",
+        "text": "Familia de peces marinos que incluye los rapes. Tienen cabeza ancha y aplanada, boca grande y un radio de la aleta dorsal modificado como señuelo.",
+        "contrast": "El señuelo se sitúa por delante de la boca y ayuda a atraer presas; el aspecto de la cabeza contrasta con el cuerpo que se estrecha hacia la cola.",
+        "source": "https://www.fao.org/4/x0170f/x0170f50.pdf"
+      }
     },
     "family:Lotidae": {
       "name": "Lotidae",
@@ -2984,7 +3002,13 @@
     },
     "family:Merlucciidae": {
       "name": "Merlucciidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Merlucciidae",
+        "text": "Familia de peces marinos que incluye las merluzas. Presentan cuerpo alargado, boca grande y aletas dorsales y anal bien desarrolladas.",
+        "contrast": "La forma de las aletas y la posición de la boca ayudan a diferenciar merluzas de otros peces de aspecto parecido; existen variaciones entre géneros.",
+        "source": "https://www.fao.org/4/x0170f/x0170f52.pdf"
+      }
     },
     "family:Meropidae": {
       "name": "Meropidae",
@@ -3042,7 +3066,13 @@
     },
     "family:Mugilidae": {
       "name": "Mugilidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Mugilidae",
+        "text": "Familia de peces que incluye mújoles y lisas. Muchos tienen cuerpo alargado, cabeza ancha y dos aletas dorsales separadas.",
+        "contrast": "Varias especies frecuentan costas y desembocaduras, pero difieren en sus labios, escamas y rasgos de las aletas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f54.pdf"
+      }
     },
     "family:Mullidae": {
       "name": "Mullidae",
@@ -3924,7 +3954,13 @@
     },
     "family:Pleuronectidae": {
       "name": "Pleuronectidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Pleuronectidae",
+        "text": "Familia de peces planos que incluye platijas y fletanes. Los adultos suelen tener los dos ojos en el lado derecho del cuerpo y viven asociados al fondo.",
+        "contrast": "La cara ocular y la ciega suelen tener colores distintos; hay excepciones individuales a la posición habitual de los ojos.",
+        "source": "https://www.fao.org/4/x0170f/x0170f60.pdf"
+      }
     },
     "family:Pleurotaceae": {
       "name": "Pleurotaceae",
@@ -4216,7 +4252,13 @@
     },
     "family:Rajidae": {
       "name": "Rajidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Rajidae",
+        "text": "Familia de rayas con cuerpo aplanado y aletas pectorales anchas que forman un disco. Las hendiduras branquiales se encuentran en la cara inferior.",
+        "contrast": "Muchas especies ponen huevos en cápsulas córneas; la forma del disco y la disposición de espinas ayudan a diferenciar las rayas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f14.pdf"
+      }
     },
     "family:Rallidae": {
       "name": "Rallidae",
@@ -4441,7 +4483,13 @@
     },
     "family:Salmonidae": {
       "name": "Salmonidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Salmonidae",
+        "text": "Familia de peces que incluye salmones y truchas. La mayoría presenta una pequeña aleta adiposa detrás de la dorsal principal.",
+        "contrast": "Algunas especies migran entre agua dulce y mar, mientras otras permanecen en aguas continentales; la presencia de aleta adiposa no es exclusiva de la familia.",
+        "source": "https://www.fao.org/4/x0170f/x0170f61.pdf"
+      }
     },
     "family:Salticidae": {
       "name": "Salticidae",
@@ -4570,11 +4618,23 @@
     },
     "family:Scombridae": {
       "name": "Scombridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scombridae",
+        "text": "Familia de peces marinos que incluye caballas, bonitos y atunes. Tienen cuerpo generalmente fusiforme, cola ahorquillada y pequeñas pínulas detrás de las aletas dorsal y anal.",
+        "contrast": "La forma y el tamaño varían desde caballas hasta grandes atunes; las pínulas ayudan a distinguirlos de muchos otros peces de cuerpo fusiforme.",
+        "source": "https://www.fao.org/4/x0170f/x0170f64.pdf"
+      }
     },
     "family:Scophthalmidae": {
       "name": "Scophthalmidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scophthalmidae",
+        "text": "Familia de peces planos que incluye rodaballos, rémoles y gallos. Los adultos tienen por lo general los ojos en el lado izquierdo y una boca relativamente grande.",
+        "contrast": "Su lado ocular suele estar pigmentado y el lado ciego es más claro; el contorno y la textura de la piel varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f66.pdf"
+      }
     },
     "family:Scorpaenidae": {
       "name": "Scorpaenidae",
@@ -4704,7 +4764,13 @@
     },
     "family:Soleidae": {
       "name": "Soleidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Soleidae",
+        "text": "Familia de peces planos que incluye numerosos lenguados. Sus adultos tienen el cuerpo comprimido y ambos ojos normalmente en el lado derecho.",
+        "contrast": "La boca suele ser pequeña y asimétrica; la forma del cuerpo y la disposición de las aletas ayudan a distinguirlos de otros peces planos.",
+        "source": "https://www.fao.org/4/x0170f/x0170f74.pdf"
+      }
     },
     "family:Solenidae": {
       "name": "Solenidae",
@@ -4720,7 +4786,13 @@
     },
     "family:Sparidae": {
       "name": "Sparidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sparidae",
+        "text": "Familia de peces marinos que incluye doradas, sargos y pageles. Muchos tienen cuerpo comprimido lateralmente y una aleta dorsal con radios espinosos y blandos.",
+        "contrast": "La dentición varía entre especies, con dientes adaptados a capturar o triturar distintos alimentos; el color y las bandas también son variables.",
+        "source": "https://www.fao.org/4/x0170f/x0170f77.pdf"
+      }
     },
     "family:Spatangidae": {
       "name": "Spatangidae",
@@ -5095,7 +5167,13 @@
     },
     "family:Torpedinidae": {
       "name": "Torpedinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Torpedinidae",
+        "text": "Familia de rayas eléctricas con disco corporal ancho y grueso. Presentan órganos eléctricos a ambos lados de la cabeza.",
+        "contrast": "La forma redondeada y las descargas eléctricas ayudan a reconocerlas; se distinguen de muchas rayas de disco más fino y cola alargada.",
+        "source": "https://www.fao.org/4/x0170f/x0170f16.pdf"
+      }
     },
     "family:Tortricidae": {
       "name": "Tortricidae",
@@ -5127,7 +5205,13 @@
     },
     "family:Triakidae": {
       "name": "Triakidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Triakidae",
+        "text": "Familia de tiburones que incluye las musolas y el cazón. Sus miembros tienen cuerpo alargado, dos aletas dorsales y una aleta anal.",
+        "contrast": "En Mustelus los dientes suelen formar superficies de trituración, mientras Galeorhinus presenta dientes con cúspides cortantes.",
+        "source": "https://www.fao.org/4/x0170f/x0170f10.pdf"
+      }
     },
     "family:Trichinellidae": {
       "name": "Trichinellidae",
@@ -5150,7 +5234,13 @@
     },
     "family:Triglidae": {
       "name": "Triglidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Triglidae",
+        "text": "Familia de peces marinos que incluye rubios y perlones. Tienen cabeza con placas óseas y radios anteriores de las aletas pectorales separados del resto.",
+        "contrast": "Los radios libres pueden apoyarse en el fondo y explorar el sustrato; el tamaño y el dibujo de las aletas varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f85.pdf"
+      }
     },
     "family:Trigoniidae": {
       "name": "Trigoniidae",
