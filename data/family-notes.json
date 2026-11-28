@@ -89,7 +89,13 @@
     },
     "family:Aeshnidae": {
       "name": "Aeshnidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Aeshnidae",
+        "text": "Libélulas grandes y de vuelo rápido, con ojos compuestos que ocupan gran parte de la cabeza. Muchas presentan marcas verdes o azules.",
+        "contrast": "Vistos desde arriba, los ojos se tocan. En las alas anteriores y posteriores se reconocen triángulos de venación semejantes.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-aeshnidae/"
+      }
     },
     "family:Agaricaceae": {
       "name": "Agaricaceae",
@@ -222,7 +228,7 @@
       "guide": {
         "name": "Amanitaceae",
         "text": "Familia de hongos que incluye Amanita y Limacella. Muchas especies forman setas con sombrero, láminas y pie central, aunque también existen formas con esporas retenidas en el interior.",
-        "contrast": "En las formas con láminas, la trama de estas es bilateral; en el pie aparecen células redondeadas dispuestas en cadenas, visibles al microscopio.",
+        "contrast": "Al microscopio, las hifas de la lámina se curvan desde su eje central hacia ambas caras. En el pie aparecen células hinchadas que pueden estar aisladas o formar cadenas.",
         "source": "https://www.asturnatura.com/familia/amanitaceae"
       }
     },
@@ -1005,11 +1011,23 @@
     },
     "family:Calliphoridae": {
       "name": "Calliphoridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Calliphoridae",
+        "text": "Moscas entre las que abundan los adultos con brillo azul o verde metálico. En la base de las alas se aprecian escamas membranosas prominentes, llamadas calípteros.",
+        "contrast": "Con lupa puede observarse la arista plumosa de la antena. La combinación de estos rasgos orienta mejor que el brillo por sí solo.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-calliphoridae/"
+      }
     },
     "family:Calopterygidae": {
       "name": "Calopterygidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Calopterygidae",
+        "text": "Caballitos del diablo de alas relativamente anchas, a menudo oscuras o con bandas. Muchos adultos tienen reflejos metálicos.",
+        "contrast": "Entre la base del ala y el nodo, un engrosamiento del borde delantero, se ven numerosas venas transversales, habitualmente diez o más.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-calopterygidae/"
+      }
     },
     "family:Calymenidae": {
       "name": "Calymenidae",
@@ -1465,7 +1483,13 @@
     },
     "family:Coenagrionidae": {
       "name": "Coenagrionidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Coenagrionidae",
+        "text": "Caballitos del diablo de abdomen largo y delgado y alas estrechas, generalmente transparentes. A menudo se posan en vegetación baja cerca del agua.",
+        "contrast": "Suelen reunir las alas sobre el dorso al posarse. Antes del nodo se distinguen dos venas transversales en cada ala.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-coenagrionidae/"
+      }
     },
     "family:Colubridae": {
       "name": "Colubridae",
@@ -2447,7 +2471,13 @@
     },
     "family:Gomphidae": {
       "name": "Gomphidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gomphidae",
+        "text": "Libélulas con los ojos compuestos bien separados. En muchas, los últimos segmentos del abdomen se ensanchan y forman una maza.",
+        "contrast": "La separación de los ojos ayuda a reconocer incluso las especies cuya maza apenas se aprecia.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-gomphidae/"
+      }
     },
     "family:Gomphotheriidae": {
       "name": "Gomphotheriidae",
@@ -2501,7 +2531,13 @@
     },
     "family:Gryllotalpidae": {
       "name": "Gryllotalpidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gryllotalpidae",
+        "text": "Ortópteros conocidos como grillotopos. El primer par de patas es ancho y está especializado en excavar galerías en el suelo.",
+        "contrast": "La forma de pala de las patas delanteras permite distinguirlos de otros grillos. Según la especie, se alimentan de raíces o de pequeños animales.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/family-gryllotalpidae/"
+      }
     },
     "family:Gryphaeidae": {
       "name": "Gryphaeidae",
@@ -2552,7 +2588,7 @@
       "guide": {
         "name": "Helvellaceae",
         "text": "Familia de hongos ascomicetos que incluye el género Helvella. Sus fructificaciones pueden tener formas de copa o de silla de montar, a menudo sostenidas por un pie.",
-        "contrast": "La forma externa varía entre especies: algunas Helvella tienen una copa y otras presentan lóbulos semejantes a una silla.",
+        "contrast": "En Helvella, la parte fértil puede plegarse en lóbulos con forma de silla de montar. En las colmenillas del género Morchella se distinguen numerosas cavidades delimitadas por crestas.",
         "source": "https://www.asturnatura.com/orden/pezizales"
       }
     },
@@ -2688,7 +2724,13 @@
     },
     "family:Ichneumonidae": {
       "name": "Ichneumonidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ichneumonidae",
+        "text": "Avispas parasitoides generalmente esbeltas, de antenas largas con numerosos segmentos. Las larvas de muchas especies se desarrollan en otros insectos inmaduros.",
+        "contrast": "El ovipositor sobresale mucho en algunas hembras. Para reconocer ejemplares con ovipositor corto también se examinan la venación alar y los segmentos de las antenas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hymenoptera/family-ichneumonidae/"
+      }
     },
     "family:Iguanidae": {
       "name": "Iguanidae",
@@ -2813,7 +2855,7 @@
       "guide": {
         "name": "Lamnidae",
         "text": "Familia de tiburones que incluye el tiburón blanco, los marrajos y el cailón. Tienen cuerpo fusiforme, cinco hendiduras branquiales a cada lado y una cola con dos lóbulos bien desarrollados.",
-        "contrast": "Los lamnidos son nadadores activos; el tamaño, la forma de los dientes y la coloración permiten diferenciar sus especies.",
+        "contrast": "Los lámnidos son nadadores activos; el tamaño, la forma de los dientes y la coloración permiten diferenciar sus especies.",
         "source": "https://www.fao.org/4/x0170f/x0170f05.pdf"
       }
     },
@@ -2899,7 +2941,13 @@
     },
     "family:Lestidae": {
       "name": "Lestidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Lestidae",
+        "text": "Caballitos del diablo que frecuentan aguas quietas o lentas. Muchos adultos presentan reflejos verdes o bronceados.",
+        "contrast": "Al descansar suelen mantener las alas entreabiertas, una postura que permite distinguirlos de muchos otros caballitos del diablo.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-lestidae/"
+      }
     },
     "family:Leuciscidae": {
       "name": "Leuciscidae",
@@ -2922,7 +2970,13 @@
     },
     "family:Libellulidae": {
       "name": "Libellulidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Libellulidae",
+        "text": "Libélulas frecuentes en charcas y lagos. Muchas presentan manchas en las alas y dibujos de color en el tórax o el abdomen.",
+        "contrast": "En el ala posterior, varias venas delimitan una figura semejante a un pie con talón y punta. Este detalle ayuda a identificar ejemplares de alas transparentes.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-odonata/family-libellulidae/"
+      }
     },
     "family:Lichinaceae": {
       "name": "Lichinaceae",
@@ -3224,7 +3278,13 @@
     },
     "family:Meloidae": {
       "name": "Meloidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Meloidae",
+        "text": "Escarabajos de cuerpo alargado, pronoto estrecho y élitros relativamente blandos. En los adultos, cada uña del pie suele presentar dos ramas.",
+        "contrast": "Comparten con muchos tenebriónidos la fórmula tarsal 5-5-4. La división de las uñas ayuda a distinguirlos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-meloidae/"
+      }
     },
     "family:Membracidae": {
       "name": "Membracidae",
@@ -3507,7 +3567,13 @@
     },
     "family:Nepidae": {
       "name": "Nepidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Nepidae",
+        "text": "Chinches acuáticas depredadoras que sujetan a sus presas con el primer par de patas. Suelen acechar entre plantas sumergidas.",
+        "contrast": "Dos apéndices del extremo abdominal se unen para formar un tubo que alcanza el aire de la superficie mientras el cuerpo permanece bajo el agua.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-nepidae/"
+      }
     },
     "family:Nereididae": {
       "name": "Nereididae",
@@ -4605,7 +4671,13 @@
     },
     "family:Reduviidae": {
       "name": "Reduviidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Reduviidae",
+        "text": "Chinches de cabeza generalmente alargada y estrecha detrás de los ojos. La mayoría captura otros artrópodos con un pico articulado de tres segmentos.",
+        "contrast": "En reposo, el pico encaja en un surco en la cara inferior del tórax, entre las patas delanteras.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-reduviidae-2/"
+      }
     },
     "family:Regulidae": {
       "name": "Regulidae",
@@ -4912,7 +4984,13 @@
     },
     "family:Scoliidae": {
       "name": "Scoliidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scoliidae",
+        "text": "Avispas de cuerpo piloso, con frecuencia oscuras y con manchas o bandas amarillas en el abdomen. Los adultos visitan flores para tomar néctar.",
+        "contrast": "Las alas presentan finas arrugas longitudinales. Las larvas se desarrollan como parasitoides sobre larvas de escarabajos escarabeidos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hymenoptera/family-scoliidae/"
+      }
     },
     "family:Scolopacidae": {
       "name": "Scolopacidae",
@@ -5019,7 +5097,13 @@
     },
     "family:Sesiidae": {
       "name": "Sesiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sesiidae",
+        "text": "Polillas de actividad habitualmente diurna. Muchas presentan zonas transparentes en las alas y un aspecto que recuerda al de las avispas.",
+        "contrast": "El parecido se observa en el adulto. Las orugas de diversas especies viven dentro de los tejidos de plantas leñosas o herbáceas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/"
+      }
     },
     "family:Sigillariaceae": {
       "name": "Sigillariaceae",
@@ -5173,7 +5257,13 @@
     },
     "family:Staphylinidae": {
       "name": "Staphylinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Staphylinidae",
+        "text": "Escarabajos en su mayoría alargados, con élitros tan cortos que dejan al descubierto varios segmentos abdominales. Las alas posteriores se pliegan bajo los élitros.",
+        "contrast": "Su silueta puede recordar a una tijereta. El extremo del abdomen carece de las pinzas características de las tijeretas adultas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-staphylinidae/"
+      }
     },
     "family:Staphylococcaceae": {
       "name": "Staphylococcaceae",
@@ -5271,7 +5361,13 @@
     },
     "family:Tabanidae": {
       "name": "Tabanidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tabanidae",
+        "text": "Dípteros de cuerpo robusto que incluyen los tábanos. Los grandes ojos compuestos ocupan buena parte de la cabeza y pueden mostrar colores vivos.",
+        "contrast": "Cerca de la punta del ala dos ramas de la vena radial divergen en forma de Y. El tercer segmento antenal es alargado y presenta anillos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-tabanidae/"
+      }
     },
     "family:Tabellariaceae": {
       "name": "Tabellariaceae",
@@ -5361,6 +5457,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Tenebrionidae",
+        "text": "Familia de escarabajos que incluye numerosas formas oscuras adaptadas a medios áridos. Algunas especies también viven en granos almacenados.",
+        "contrast": "Un rasgo más informativo que el color es el número habitual de segmentos de los tarsos, cinco en las patas anteriores y medias y cuatro en las posteriores.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-tenebrionidae/"
       }
     },
     "family:Tentaculitidae": {
@@ -5489,15 +5591,33 @@
     },
     "family:Tineidae": {
       "name": "Tineidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tineidae",
+        "text": "Familia de pequeñas polillas que incluye las polillas de la ropa. Las larvas de algunas especies aprovechan fibras de origen animal.",
+        "contrast": "En la polilla portaestuche, la larva lleva una cubierta que construye a su alrededor. Este comportamiento solo caracteriza a parte de la familia.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/"
+      }
     },
     "family:Tingidae": {
       "name": "Tingidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tingidae",
+        "text": "Chinches fitófagas que suelen alimentarse en el envés de las hojas. El pronoto y las alas anteriores de los adultos forman una trama con aspecto de encaje.",
+        "contrast": "Las ninfas suelen ser oscuras y llevar espinas dorsales. El dibujo reticulado se aprecia mejor en el adulto.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-tingidae/"
+      }
     },
     "family:Tipulidae": {
       "name": "Tipulidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tipulidae",
+        "text": "Dípteros de patas muy largas y frágiles, frecuentes en lugares húmedos. Detrás de las alas se aprecian los balancines alargados.",
+        "contrast": "Vista desde arriba, una sutura en forma de V cruza el tórax. Es un rasgo más preciso que la semejanza superficial con un mosquito.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-tipulidae/"
+      }
     },
     "family:Tonicellidae": {
       "name": "Tonicellidae",
@@ -5519,7 +5639,13 @@
     },
     "family:Tortricidae": {
       "name": "Tortricidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tortricidae",
+        "text": "Familia de polillas cuyas orugas se alimentan en hojas, tallos o frutos. Incluye la carpocapsa, que se desarrolla en el interior de frutos como la manzana.",
+        "contrast": "El lugar de alimentación varía entre especies. Las que viven en frutos pueden pasar inadvertidas desde el exterior.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/"
+      }
     },
     "family:Toxasteridae": {
       "name": "Toxasteridae",
