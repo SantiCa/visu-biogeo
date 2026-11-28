@@ -39,7 +39,13 @@
     },
     "family:Acipenseridae": {
       "name": "Acipenseridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Acipenseridae",
+        "text": "Familia de peces que incluye los esturiones. Tienen cuerpo alargado, filas de placas óseas externas y boca situada en la cara inferior de la cabeza.",
+        "contrast": "Los barbillones situados delante de la boca y la cola con lóbulos desiguales ayudan a reconocerlos; el rostro y las placas varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f23.pdf"
+      }
     },
     "family:Acrididae": {
       "name": "Acrididae",
@@ -158,7 +164,13 @@
     },
     "family:Alopiidae": {
       "name": "Alopiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Alopiidae",
+        "text": "Familia de tiburones conocidos como zorros marinos. Se caracteriza por el lóbulo superior de la aleta caudal, extraordinariamente alargado.",
+        "contrast": "La cola larga es un rasgo de reconocimiento importante; las especies difieren en el tamaño de los ojos y en otros detalles de la cabeza y las aletas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f04.pdf"
+      }
     },
     "family:Alosidae": {
       "name": "Alosidae",
@@ -286,7 +298,13 @@
     },
     "family:Anguillidae": {
       "name": "Anguillidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Anguillidae",
+        "text": "Familia de peces que incluye las anguilas. Tienen cuerpo muy alargado y aletas dorsal, caudal y anal continuas, sin aletas pélvicas.",
+        "contrast": "Las anguilas se reproducen en el mar y muchas especies pasan parte de su vida en agua dulce; su aspecto alargado no es exclusivo de esta familia.",
+        "source": "https://www.fao.org/4/x0170f/x0170f24.pdf"
+      }
     },
     "family:Annonaceae": {
       "name": "Annonaceae",
@@ -461,7 +479,13 @@
     },
     "family:Argentinidae": {
       "name": "Argentinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Argentinidae",
+        "text": "Familia de peces marinos que incluye las argentinas. Muchos presentan cuerpo alargado y plateado, ojos relativamente grandes y una pequeña aleta adiposa.",
+        "contrast": "La aleta adiposa también aparece en otros grupos de peces; el tamaño de la boca y la posición de las aletas ayudan a distinguir especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f25.pdf"
+      }
     },
     "family:Argonautidae": {
       "name": "Argonautidae",
@@ -636,7 +660,13 @@
     },
     "family:Balistidae": {
       "name": "Balistidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Balistidae",
+        "text": "Familia de peces marinos que incluye los peces ballesta. Tienen cuerpo comprimido, piel resistente y una aleta dorsal anterior con espinas.",
+        "contrast": "La primera espina dorsal puede quedar bloqueada mediante la segunda; la coloración y el contorno varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f26.pdf"
+      }
     },
     "family:Bangiaceae": {
       "name": "Bangiaceae",
@@ -677,7 +707,13 @@
     },
     "family:Berycidae": {
       "name": "Berycidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Berycidae",
+        "text": "Familia de peces marinos que incluye los berices. Tienen cuerpo relativamente alto y comprimido, ojos grandes y aletas con radios espinosos.",
+        "contrast": "La forma de la aleta dorsal y el número de radios ayudan a distinguir especies; el tamaño del ojo no identifica por sí solo la familia.",
+        "source": "https://www.fao.org/4/x0170f/x0170f26.pdf"
+      }
     },
     "family:Betulaceae": {
       "name": "Betulaceae",
@@ -745,7 +781,13 @@
     },
     "family:Blenniidae": {
       "name": "Blenniidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Blenniidae",
+        "text": "Familia de peces que incluye muchos blénidos. Suelen tener cuerpo alargado, piel sin escamas y vivir cerca del fondo en zonas costeras.",
+        "contrast": "Algunas especies poseen tentáculos sobre los ojos o en la cabeza; su presencia y forma varían y ayudan en la identificación.",
+        "source": "https://www.fao.org/4/x0170f/x0170f27.pdf"
+      }
     },
     "family:Boletaceae": {
       "name": "Boletaceae",
@@ -782,7 +824,13 @@
     },
     "family:Bothidae": {
       "name": "Bothidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Bothidae",
+        "text": "Familia de peces planos que incluye los arnoglosos. Los adultos tienen el cuerpo comprimido y normalmente ambos ojos en el lado izquierdo.",
+        "contrast": "La cara ocular suele estar pigmentada y la ciega es más clara; el tamaño de la boca y la forma de las aletas varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f28.pdf"
+      }
     },
     "family:Bovidae": {
       "name": "Bovidae",
@@ -1014,7 +1062,13 @@
     },
     "family:Carangidae": {
       "name": "Carangidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Carangidae",
+        "text": "Familia de peces marinos que incluye jureles, pámpanos y serviolas. Su cuerpo suele estar comprimido lateralmente y muchas especies tienen cola ahorquillada.",
+        "contrast": "Algunos carángidos presentan escudetes óseos en la línea lateral, pero la forma del cuerpo y el desarrollo de estos escudos varían.",
+        "source": "https://www.fao.org/4/x0170f/x0170f31.pdf"
+      }
     },
     "family:Carcharhinidae": {
       "name": "Carcharhinidae",
@@ -1296,7 +1350,13 @@
     },
     "family:Clupeidae": {
       "name": "Clupeidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Clupeidae",
+        "text": "Familia de peces que incluye sardinas, arenques y especies afines. Muchos tienen cuerpo comprimido, escamas plateadas y una sola aleta dorsal.",
+        "contrast": "Numerosas especies forman bancos, pero la forma del cuerpo y el hábitat varían; las escamas plateadas no bastan para identificar la familia.",
+        "source": "https://www.fao.org/4/x0170f/x0170f36.pdf"
+      }
     },
     "family:Clypeasteridae": {
       "name": "Clypeasteridae",
@@ -2237,7 +2297,13 @@
     },
     "family:Gobiidae": {
       "name": "Gobiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gobiidae",
+        "text": "Familia diversa de peces que incluye los gobios. Muchas especies son pequeñas y viven cerca del fondo, con dos aletas dorsales y aletas pélvicas a menudo unidas en un disco.",
+        "contrast": "El disco pélvico ayuda a adherirse al sustrato, pero su desarrollo varía; existen gobios marinos, de estuario y de agua dulce.",
+        "source": "https://www.fao.org/4/x0170f/x0170f44.pdf"
+      }
     },
     "family:Gobionidae": {
       "name": "Gobionidae",
@@ -3028,11 +3094,23 @@
     },
     "family:Mobulidae": {
       "name": "Mobulidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Mobulidae",
+        "text": "Familia de rayas marinas que incluye mantas y mobulas. Sus aletas pectorales forman un disco muy ancho y presentan prolongaciones cefálicas junto a la boca.",
+        "contrast": "Las prolongaciones cefálicas pueden enrollarse o extenderse; las proporciones del disco y la posición de la boca ayudan a distinguir géneros.",
+        "source": "https://www.fao.org/4/x0170f/x0170f12.pdf"
+      }
     },
     "family:Molidae": {
       "name": "Molidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Molidae",
+        "text": "Familia de peces que incluye los peces luna. Tienen cuerpo alto y comprimido, con aletas dorsal y anal grandes y una parte posterior llamada clavus.",
+        "contrast": "La silueta corta y alta es característica de muchas especies, aunque algunas presentan cuerpo más alargado; el clavus no es una cola típica ahorquillada.",
+        "source": "https://www.fao.org/4/x0170f/x0170f53.pdf"
+      }
     },
     "family:Monograptidae": {
       "name": "Monograptidae",
@@ -4661,7 +4739,13 @@
     },
     "family:Scyliorhinidae": {
       "name": "Scyliorhinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Scyliorhinidae",
+        "text": "Familia de tiburones que incluye pintarrojas. Tienen cuerpo alargado, ojos de forma variable y dos aletas dorsales situadas hacia la parte posterior.",
+        "contrast": "Muchas especies presentan manchas o dibujos sobre la piel y ponen huevos en cápsulas; el patrón y el tamaño varían entre especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f07.pdf"
+      }
     },
     "family:Scyllaridae": {
       "name": "Scyllaridae",
@@ -5073,7 +5157,13 @@
     },
     "family:Tetraodontidae": {
       "name": "Tetraodontidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Tetraodontidae",
+        "text": "Familia que incluye peces globo, capaces en muchas especies de hinchar el cuerpo. Sus dientes forman placas resistentes y carecen de aletas pélvicas.",
+        "contrast": "La forma y los colores varían entre especies; la capacidad de inflarse también aparece en otros peces de grupos próximos.",
+        "source": "https://www.fao.org/4/ad468e/ad468eNB.pdf"
+      }
     },
     "family:Tettigoniidae": {
       "name": "Tettigoniidae",
