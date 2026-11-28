@@ -44,7 +44,7 @@
         "name": "Acipenseridae",
         "text": "Familia de peces que incluye los esturiones. Tienen cuerpo alargado, filas de placas óseas externas y boca situada en la cara inferior de la cabeza.",
         "contrast": "Los barbillones situados delante de la boca y la cola con lóbulos desiguales ayudan a reconocerlos; el rostro y las placas varían entre especies.",
-        "source": "https://www.fao.org/4/x0170f/x0170f23.pdf"
+        "source": "https://www.fao.org/4/x0170f/x0170f23.pdf#page=1"
       }
     },
     "family:Acrididae": {
@@ -53,8 +53,8 @@
       "guide": {
         "name": "Acrididae",
         "text": "Familia de saltamontes con antenas generalmente cortas y patas posteriores adaptadas al salto. Muchas especies se alimentan de plantas.",
-        "contrast": "Sus antenas suelen ser más cortas que el cuerpo; en los tettigónidos suelen ser muy largas. Algunos acrídidos forman poblaciones migratorias, pero no todos.",
-        "source": "https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/"
+        "contrast": "Las antenas suelen ser más cortas que el cuerpo. Cuando se distingue el tímpano, se encuentra en el primer segmento abdominal.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/family-acrididae/"
       }
     },
     "family:Acropeltidae": {
@@ -193,7 +193,7 @@
         "name": "Alopiidae",
         "text": "Familia de tiburones conocidos como zorros marinos. Se caracteriza por el lóbulo superior de la aleta caudal, extraordinariamente alargado.",
         "contrast": "La cola larga es un rasgo de reconocimiento importante; las especies difieren en el tamaño de los ojos y en otros detalles de la cabeza y las aletas.",
-        "source": "https://www.fao.org/4/x0170f/x0170f04.pdf"
+        "source": "https://www.fao.org/4/x0170f/x0170f04.pdf#page=1"
       }
     },
     "family:Alosidae": {
@@ -333,7 +333,7 @@
         "name": "Anguillidae",
         "text": "Familia de peces que incluye las anguilas. Tienen cuerpo muy alargado y aletas dorsal, caudal y anal continuas, sin aletas pélvicas.",
         "contrast": "Las anguilas se reproducen en el mar y muchas especies pasan parte de su vida en agua dulce; su aspecto alargado no es exclusivo de esta familia.",
-        "source": "https://www.fao.org/4/x0170f/x0170f24.pdf"
+        "source": "https://www.fao.org/4/x0170f/x0170f24.pdf#page=5"
       }
     },
     "family:Annonaceae": {
@@ -719,7 +719,7 @@
         "name": "Balistidae",
         "text": "Familia de peces marinos que incluye los peces ballesta. Tienen cuerpo comprimido, piel resistente y una aleta dorsal anterior con espinas.",
         "contrast": "La primera espina dorsal puede quedar bloqueada mediante la segunda; la coloración y el contorno varían entre especies.",
-        "source": "https://www.fao.org/4/x0170f/x0170f26.pdf"
+        "source": "https://www.fao.org/4/x0170f/x0170f26.pdf#page=1"
       }
     },
     "family:Bangiaceae": {
@@ -766,7 +766,7 @@
         "name": "Berycidae",
         "text": "Familia de peces marinos que incluye los berices. Tienen cuerpo relativamente alto y comprimido, ojos grandes y aletas con radios espinosos.",
         "contrast": "La forma de la aleta dorsal y el número de radios ayudan a distinguir especies; el tamaño del ojo no identifica por sí solo la familia.",
-        "source": "https://www.fao.org/4/x0170f/x0170f26.pdf"
+        "source": "https://www.fao.org/4/x0170f/x0170f26.pdf#page=10"
       }
     },
     "family:Betulaceae": {
@@ -909,7 +909,13 @@
     },
     "family:Bramidae": {
       "name": "Bramidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Bramidae",
+        "text": "Peces marinos de cuerpo comprimido lateralmente que incluyen la japuta. En Brama brama, el perfil de la frente es convexo y la boca se abre oblicuamente.",
+        "contrast": "En la japuta, las bases largas de la dorsal y la anal recorren buena parte del contorno del cuerpo y contrastan con el estrecho pedúnculo caudal.",
+        "source": "https://www.fao.org/4/x0170f/x0170f30.pdf"
+      }
     },
     "family:Branchiostomatidae": {
       "name": "Branchiostomatidae",
@@ -1144,7 +1150,13 @@
     },
     "family:Carcharhinidae": {
       "name": "Carcharhinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Carcharhinidae",
+        "text": "Tiburones de cuerpo fusiforme, con cinco aberturas branquiales por lado y dos aletas dorsales sin espinas. En muchas especies destaca la primera dorsal triangular.",
+        "contrast": "El párpado inferior móvil puede cubrir el ojo. La forma de los dientes y la posición de las dorsales ayudan a separar especies de silueta parecida.",
+        "source": "https://www.fao.org/4/x0170f/x0170f04.pdf"
+      }
     },
     "family:Carcinidae": {
       "name": "Carcinidae",
@@ -1211,7 +1223,13 @@
     },
     "family:Cepolidae": {
       "name": "Cepolidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cepolidae",
+        "text": "Familia de peces marinos que incluye las cintas del género Cepola. En estas, el cuerpo es largo, estrecho de perfil y muy comprimido lateralmente.",
+        "contrast": "En Cepola macrophthalma, la cabeza es corta y la altura del cuerpo disminuye gradualmente hacia la punta de la cola.",
+        "source": "https://www.fao.org/4/x0170f/x0170f35.pdf"
+      }
     },
     "family:Cerambycidae": {
       "name": "Cerambycidae",
@@ -1256,7 +1274,13 @@
     },
     "family:Cetorhinidae": {
       "name": "Cetorhinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cetorhinidae",
+        "text": "Familia del tiburón peregrino, Cetorhinus maximus. Las cinco hendiduras branquiales de cada lado son tan largas que rodean casi toda la cabeza.",
+        "contrast": "Dentro de los arcos branquiales, unas estructuras finas a modo de peine retienen el plancton que entra por la boca.",
+        "source": "https://www.fao.org/4/x0170f/x0170f05.pdf"
+      }
     },
     "family:Cettiidae": {
       "name": "Cettiidae",
@@ -1294,7 +1318,13 @@
     },
     "family:Chimaeridae": {
       "name": "Chimaeridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Chimaeridae",
+        "text": "Peces cartilaginosos de cabeza grande y cola que se afina hacia el extremo. Una cubierta carnosa deja visible una sola abertura branquial a cada lado.",
+        "contrast": "La primera aleta dorsal lleva una espina fuerte. La boca presenta placas dentarias que trituran el alimento.",
+        "source": "https://www.fao.org/4/x0170f/x0170f17.pdf"
+      }
     },
     "family:Chitonidae": {
       "name": "Chitonidae",
@@ -1523,7 +1553,13 @@
     },
     "family:Congridae": {
       "name": "Congridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Congridae",
+        "text": "Peces de cuerpo alargado que incluyen los congrios y las anguilas jardineras. La parte anterior suele ser cilíndrica y la posterior se comprime hacia la cola.",
+        "contrast": "En Conger se distinguen las pectorales detrás de la cabeza y una dorsal que continúa hasta la cola. Las morenas carecen de pectorales.",
+        "source": "https://www.fao.org/4/x0170f/x0170f38.pdf"
+      }
     },
     "family:Conidae": {
       "name": "Conidae",
@@ -1798,7 +1834,13 @@
     },
     "family:Dasyatidae": {
       "name": "Dasyatidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Dasyatidae",
+        "text": "Rayas de fondo con las aletas pectorales unidas a la cabeza en un disco y una cola habitualmente larga y delgada. Muchas llevan uno o varios aguijones caudales.",
+        "contrast": "La forma del hocico, el contorno del disco y los pliegues cutáneos de la cola ayudan a distinguir las especies.",
+        "source": "https://www.fao.org/4/x0170f/x0170f12.pdf"
+      }
     },
     "family:Davalliaceae": {
       "name": "Davalliaceae",
@@ -2197,7 +2239,13 @@
     },
     "family:Exocoetidae": {
       "name": "Exocoetidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Exocoetidae",
+        "text": "Peces voladores de aguas superficiales. Sus grandes aletas pectorales se abren lateralmente y permiten planear tras salir del agua.",
+        "contrast": "En algunas especies también se alargan las aletas pélvicas, de modo que se distinguen dos pares de superficies de planeo.",
+        "source": "https://www.fao.org/4/x0170f/x0170f40.pdf"
+      }
     },
     "family:Fabaceae": {
       "name": "Fabaceae",
@@ -2652,7 +2700,13 @@
     },
     "family:Hexanchidae": {
       "name": "Hexanchidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Hexanchidae",
+        "text": "Tiburones de boca amplia que presentan seis o siete aberturas branquiales a cada lado. Su única aleta dorsal queda muy atrás en el cuerpo.",
+        "contrast": "En la mandíbula inferior destacan dientes anchos con varias puntas alineadas como los dientes de un peine.",
+        "source": "https://www.fao.org/4/x0170f/x0170f05.pdf"
+      }
     },
     "family:Hiatellidae": {
       "name": "Hiatellidae",
@@ -3454,7 +3508,13 @@
     },
     "family:Mullidae": {
       "name": "Mullidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Mullidae",
+        "text": "Peces de fondo que incluyen los salmonetes. Bajo el mentón presentan dos barbillones gruesos y móviles con los que exploran el sustrato.",
+        "contrast": "Los barbillones pueden replegarse contra la garganta. Las dos aletas dorsales quedan claramente separadas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f55.pdf"
+      }
     },
     "family:Munididae": {
       "name": "Munididae",
@@ -3462,7 +3522,13 @@
     },
     "family:Muraenidae": {
       "name": "Muraenidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Muraenidae",
+        "text": "Peces alargados que incluyen las morenas. Carecen de aletas pectorales y pélvicas y presentan aberturas branquiales pequeñas a los lados de la cabeza.",
+        "contrast": "La posición y la forma de las narinas ayudan a distinguir géneros. En Muraena helena tanto las anteriores como las posteriores forman tubos.",
+        "source": "https://www.fao.org/4/x0170f/x0170f56.pdf"
+      }
     },
     "family:Muricidae": {
       "name": "Muricidae",
@@ -3521,7 +3587,13 @@
     },
     "family:Myliobatidae": {
       "name": "Myliobatidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Myliobatidae",
+        "text": "Rayas águila con aletas pectorales prolongadas lateralmente. El disco es más ancho que largo y la cabeza sobresale por delante de él.",
+        "contrast": "En la cara inferior, los dientes contiguos forman placas trituradoras. En vista dorsal destaca la separación entre la cabeza y las pectorales.",
+        "source": "https://www.fao.org/4/x0170f/x0170f13.pdf"
+      }
     },
     "family:Myophorellidae": {
       "name": "Myophorellidae",
@@ -3908,7 +3980,13 @@
     },
     "family:Oxynotidae": {
       "name": "Oxynotidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Oxynotidae",
+        "text": "Tiburones de cuerpo grueso y alto, con sección transversal aproximadamente triangular. Las dos aletas dorsales son prominentes y llevan espinas.",
+        "contrast": "En el cerdo marino, Oxynotus centrina, se aprecia un pliegue longitudinal a cada lado del vientre, entre las aletas pectorales y las pélvicas.",
+        "source": "https://www.fao.org/4/x0170f/x0170f06.pdf"
+      }
     },
     "family:Paeoniaceae": {
       "name": "Paeoniaceae",
@@ -4140,7 +4218,7 @@
       "guide": {
         "name": "Pentatomidae",
         "text": "Familia de chinches terrestres que incluye numerosas chinches de las plantas. Suelen tener cuerpo ancho y un escudete triangular visible en el dorso.",
-        "contrast": "Muchas especies producen secreciones defensivas olorosas; la forma de escudo y la coloración por sí solas no identifican todas las especies.",
+        "contrast": "Además del escudete, se pueden observar con lupa los cinco segmentos de las antenas y, habitualmente, tres segmentos en cada tarso.",
         "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-pentatomidae/"
       }
     },
@@ -5323,11 +5401,23 @@
     },
     "family:Sphyraenidae": {
       "name": "Sphyraenidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sphyraenidae",
+        "text": "Las barracudas tienen cuerpo alargado, hocico puntiagudo y boca grande con dientes semejantes a colmillos. La mandíbula inferior sobresale por delante de la superior.",
+        "contrast": "Las dos aletas dorsales están muy separadas. La primera lleva espinas y la segunda queda frente a la anal.",
+        "source": "https://www.fao.org/4/x0170f/x0170f82.pdf"
+      }
     },
     "family:Sphyrnidae": {
       "name": "Sphyrnidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sphyrnidae",
+        "text": "Tiburones martillo. La parte anterior de la cabeza se ensancha hacia ambos lados y los ojos quedan situados en los extremos de esas prolongaciones.",
+        "contrast": "El contorno del borde delantero de la cabeza y sus escotaduras permiten comparar especies incluso cuando la coloración es parecida.",
+        "source": "https://www.fao.org/4/x0170f/x0170f07.pdf"
+      }
     },
     "family:Spiriferidae": {
       "name": "Spiriferidae",
@@ -5351,7 +5441,13 @@
     },
     "family:Squatinidae": {
       "name": "Squatinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Squatinidae",
+        "text": "Tiburones ángel o angelotes, de cuerpo aplanado y aletas pectorales anchas. Los ojos y los espiráculos se abren en la parte superior de la cabeza.",
+        "contrast": "El borde anterior de las pectorales queda libre junto a la cabeza. Esa separación ayuda a distinguir un angelote de una raya vista desde arriba.",
+        "source": "https://www.fao.org/4/x0170f/x0170f09.pdf"
+      }
     },
     "family:Squillidae": {
       "name": "Squillidae",
@@ -5775,7 +5871,13 @@
     },
     "family:Trachinidae": {
       "name": "Trachinidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Trachinidae",
+        "text": "Peces de fondo que incluyen los peces araña. Tienen ojos altos en la cabeza, boca oblicua y dos dorsales, la primera corta y espinosa.",
+        "contrast": "La segunda dorsal y la anal son largas. En el opérculo destaca una espina dirigida hacia atrás.",
+        "source": "https://www.fao.org/4/x0170f/x0170f83.pdf"
+      }
     },
     "family:Trachinotidae": {
       "name": "Trachinotidae",
@@ -5812,7 +5914,13 @@
     },
     "family:Trichiuridae": {
       "name": "Trichiuridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Trichiuridae",
+        "text": "Peces sable de cuerpo muy alargado y comprimido, con dorsal larga y dientes fuertes. Muchas especies presentan flancos plateados y sin escamas.",
+        "contrast": "En Lepidopus queda una pequeña aleta caudal ahorquillada. En Trichiurus el cuerpo termina en punta y carece de esa aleta.",
+        "source": "https://www.fao.org/4/x0170f/x0170f84.pdf"
+      }
     },
     "family:Triglidae": {
       "name": "Triglidae",
@@ -6081,6 +6189,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Xiphiidae",
+        "text": "Familia representada hoy por el pez espada, Xiphias gladius. Su rostro largo y aplanado nace de la mandíbula superior.",
+        "contrast": "El adulto carece de aletas pélvicas y de dientes funcionales. La dentición diminuta de los juveniles desaparece durante el crecimiento.",
+        "source": "https://www.fao.org/4/x0170f/x0170f86.pdf"
       }
     },
     "family:Xylariaceae": {
@@ -6089,7 +6203,13 @@
     },
     "family:Zeidae": {
       "name": "Zeidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Zeidae",
+        "text": "Familia que incluye el pez de San Pedro. El cuerpo es alto y muy comprimido lateralmente, y la boca puede proyectarse hacia delante.",
+        "contrast": "En Zeus faber destacan una mancha oscura en cada flanco y las prolongaciones filamentosas de la primera dorsal.",
+        "source": "https://www.fao.org/4/x0170f/x0170f86.pdf"
+      }
     },
     "family:Zygaenidae": {
       "name": "Zygaenidae",
