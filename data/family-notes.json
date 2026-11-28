@@ -521,7 +521,13 @@
     },
     "family:Asilidae": {
       "name": "Asilidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Asilidae",
+        "text": "Familia de moscas depredadoras conocidas como asílidos. Los adultos suelen tener patas fuertes, ojos prominentes y pelos en la cara alrededor del aparato bucal.",
+        "contrast": "Capturan otros insectos; algunas especies imitan el aspecto de abejas o abejorros, pero poseen un solo par de alas funcionales.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-asilidae/"
+      }
     },
     "family:Asparagaceae": {
       "name": "Asparagaceae",
@@ -1250,15 +1256,33 @@
     },
     "family:Chrysomelidae": {
       "name": "Chrysomelidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Chrysomelidae",
+        "text": "Familia de escarabajos que incluye numerosos comedores de hojas. Los adultos suelen tener cuerpo ovalado y élitros que cubren el abdomen.",
+        "contrast": "Muchas especies son coloridas o presentan dibujos, pero no todas; sus larvas y adultos se alimentan principalmente de plantas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-chrysomelidae/"
+      }
     },
     "family:Chrysopidae": {
       "name": "Chrysopidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Chrysopidae",
+        "text": "Familia de neurópteros que incluye las crisopas verdes. Los adultos suelen tener cuerpo delicado y dos pares de alas transparentes con abundantes nervaduras.",
+        "contrast": "Muchas larvas son depredadoras de pequeños artrópodos; los adultos pueden tener una alimentación distinta.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-neuroptera/family-chrysopidae/"
+      }
     },
     "family:Cicadidae": {
       "name": "Cicadidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Cicadidae",
+        "text": "Familia de hemípteros que incluye las cigarras. Los adultos tienen ojos prominentes, antenas cortas y alas membranosas con nervaduras visibles.",
+        "contrast": "Los machos de muchas especies producen sonidos mediante órganos abdominales; las ninfas viven bajo tierra y se alimentan de savia de raíces.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-homoptera/family-cicadidae/"
+      }
     },
     "family:Cicindelidae": {
       "name": "Cicindelidae",
@@ -1537,7 +1561,13 @@
     },
     "family:Culicidae": {
       "name": "Culicidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Culicidae",
+        "text": "Familia de dípteros que incluye los mosquitos. Los adultos tienen cuerpo fino, patas largas y una probóscide alargada; las larvas y pupas son acuáticas.",
+        "contrast": "En numerosas especies las hembras toman sangre, pero los machos no lo hacen y no todos los mosquitos comparten los mismos hábitos alimentarios.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-culicidae/"
+      }
     },
     "family:Cunnolitidae": {
       "name": "Cunnolitidae",
@@ -1560,7 +1590,13 @@
     },
     "family:Curculionidae": {
       "name": "Curculionidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Curculionidae",
+        "text": "Familia diversa de escarabajos que incluye muchos gorgojos. En numerosas especies la cabeza se prolonga en un rostro y las antenas son acodadas.",
+        "contrast": "La longitud del rostro varía mucho entre especies; las larvas viven en distintos tejidos vegetales o productos almacenados.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-curculionidae/"
+      }
     },
     "family:Cutleriaceae": {
       "name": "Cutleriaceae",
@@ -1783,7 +1819,13 @@
     },
     "family:Dytiscidae": {
       "name": "Dytiscidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Dytiscidae",
+        "text": "Familia de escarabajos acuáticos nadadores, con cuerpo generalmente ovalado y patas posteriores adaptadas al desplazamiento en el agua.",
+        "contrast": "Adultos y larvas son depredadores. Su forma hidrodinámica contrasta con la de escarabajos terrestres, aunque existen otros coleópteros acuáticos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-dytiscidae/"
+      }
     },
     "family:Ebenaceae": {
       "name": "Ebenaceae",
@@ -1821,7 +1863,13 @@
     },
     "family:Elateridae": {
       "name": "Elateridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Elateridae",
+        "text": "Familia de escarabajos que incluye los saltadores o elatéridos. Muchos adultos tienen cuerpo alargado y un mecanismo que produce un chasquido al flexionar el tórax.",
+        "contrast": "El mecanismo puede impulsar al animal cuando está boca arriba; las larvas suelen ser alargadas y reciben el nombre de gusanos de alambre.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-coleoptera/family-elateridae/"
+      }
     },
     "family:Electridae": {
       "name": "Electridae",
@@ -2116,7 +2164,13 @@
     },
     "family:Formicidae": {
       "name": "Formicidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Formicidae",
+        "text": "Familia de himenópteros sociales que incluye las hormigas. Presentan antenas generalmente acodadas y una cintura estrecha con uno o dos segmentos nodosos.",
+        "contrast": "Las obreras suelen carecer de alas, mientras los reproductores pueden tenerlas durante una fase de su vida; las colonias y dietas son diversas.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hymenoptera/family-formicidae/"
+      }
     },
     "family:Fringillidae": {
       "name": "Fringillidae",
@@ -2221,7 +2275,13 @@
     },
     "family:Gerridae": {
       "name": "Gerridae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gerridae",
+        "text": "Familia de chinches conocidas como zapateros. Se desplazan sobre la superficie del agua con patas largas y capturan pequeños animales mediante su aparato bucal perforador.",
+        "contrast": "Las patas medias y posteriores reparten el peso sobre la superficie; no deben confundirse con las de insectos que nadan sumergidos.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-gerridae/"
+      }
     },
     "family:Gesneriaceae": {
       "name": "Gesneriaceae",
@@ -2359,7 +2419,13 @@
     },
     "family:Gryllidae": {
       "name": "Gryllidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Gryllidae",
+        "text": "Familia de ortópteros que incluye numerosos grillos. Suelen tener antenas largas y finas, patas posteriores adaptadas al salto y órganos auditivos en las tibias anteriores.",
+        "contrast": "Muchos machos producen sonidos al frotar las alas. Las hembras de numerosas especies tienen un ovipositor alargado.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/family-gryllidae/"
+      }
     },
     "family:Gryllotalpidae": {
       "name": "Gryllotalpidae",
@@ -3352,7 +3418,13 @@
     },
     "family:Noctuidae": {
       "name": "Noctuidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Noctuidae",
+        "text": "Familia diversa de polillas que incluye muchas noctuas. Sus adultos suelen tener cuerpo robusto y alas anteriores con dibujos discretos.",
+        "contrast": "El color y los hábitos varían entre especies. Las orugas de distintos noctuidos pueden vivir sobre hojas o cerca del suelo.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/family-noctuidae/"
+      }
     },
     "family:Nostocaceae": {
       "name": "Nostocaceae",
@@ -3364,7 +3436,13 @@
     },
     "family:Notonectidae": {
       "name": "Notonectidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Notonectidae",
+        "text": "Familia de chinches acuáticas que incluye Notonecta. Presentan patas posteriores largas y adaptadas a la natación, y aparato bucal perforador.",
+        "contrast": "Nadan habitualmente con el dorso hacia abajo. Son depredadoras, a diferencia de otras chinches acuáticas de aspecto semejante.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-hemiptera-suborder-heteroptera/family-notonectidae/"
+      }
     },
     "family:Nummulitidae": {
       "name": "Nummulitidae",
@@ -4899,7 +4977,13 @@
     },
     "family:Sphingidae": {
       "name": "Sphingidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sphingidae",
+        "text": "Familia de polillas conocidas como esfinges. Muchas tienen cuerpo robusto y alas anteriores largas y estrechas, adaptadas a un vuelo rápido.",
+        "contrast": "Algunas especies permanecen suspendidas ante flores mientras se alimentan; las orugas de numerosas esfinges presentan una prolongación posterior.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-lepidoptera/family-sphingidae/"
+      }
     },
     "family:Sphyraenidae": {
       "name": "Sphyraenidae",
@@ -5027,7 +5111,13 @@
     },
     "family:Syrphidae": {
       "name": "Syrphidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Syrphidae",
+        "text": "Familia de moscas que incluye muchos sírfidos visitantes de flores. Algunas especies imitan la coloración de abejas o avispas y pueden permanecer suspendidas en vuelo.",
+        "contrast": "Como otros dípteros, los adultos tienen un solo par de alas funcionales. Sus larvas son variadas: algunas cazan pulgones y otras viven en materia en descomposición.",
+        "source": "https://genent.cals.ncsu.edu/insect-identification/order-diptera/family-syrphidae/"
+      }
     },
     "family:Tabanidae": {
       "name": "Tabanidae",
