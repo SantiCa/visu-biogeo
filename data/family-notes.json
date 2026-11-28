@@ -65,7 +65,13 @@
     },
     "family:Actiniidae": {
       "name": "Actiniidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Actiniidae",
+        "text": "Familia de anémonas marinas con cuerpo blando y tentáculos alrededor del disco oral. Muchas se adhieren al sustrato mediante un disco basal.",
+        "contrast": "Las anémonas pueden contraer los tentáculos y la columna, por lo que su aspecto cambia; no son flores ni moluscos.",
+        "source": "https://www.asturnatura.com/familia/actiniidae"
+      }
     },
     "family:Aegithalidae": {
       "name": "Aegithalidae",
@@ -528,7 +534,13 @@
     },
     "family:Aspleniaceae": {
       "name": "Aspleniaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Aspleniaceae",
+        "text": "Familia de helechos perennes con rizoma y frondes de formas variadas. Sus esporangios suelen agruparse en soros alargados sobre el envés, asociados a los nervios.",
+        "contrast": "En muchos Asplenium los soros son lineares y están protegidos por un indusio; las frondes pueden ser enteras o estar divididas.",
+        "source": "https://www.asturnatura.com/familia/aspleniaceae"
+      }
     },
     "family:Astacidae": {
       "name": "Astacidae",
@@ -717,7 +729,13 @@
     },
     "family:Blechnaceae": {
       "name": "Blechnaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Blechnaceae",
+        "text": "Familia de helechos con rizomas y soros que suelen ser alargados y se sitúan en el envés de las frondes. Sus esporangios producen esporas de un solo tipo.",
+        "contrast": "En algunos géneros las frondes fértiles y estériles tienen aspecto diferente; la forma y disposición de los soros varían dentro de la familia.",
+        "source": "https://www.asturnatura.com/familia/blechnaceae"
+      }
     },
     "family:Blenniidae": {
       "name": "Blenniidae",
@@ -1827,7 +1845,13 @@
     },
     "family:Equisetaceae": {
       "name": "Equisetaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Equisetaceae",
+        "text": "Familia de plantas vasculares que incluye las colas de caballo. Presentan rizomas y tallos articulados con nudos, donde se disponen hojas pequeñas soldadas en vainas.",
+        "contrast": "Las esporas se producen en estructuras terminales llamadas estróbilos. Algunas especies tienen tallos fértiles distintos de los vegetativos.",
+        "source": "https://www.asturnatura.com/familia/equisetaceae"
+      }
     },
     "family:Erebidae": {
       "name": "Erebidae",
@@ -2400,7 +2424,13 @@
     },
     "family:Hymenophyllaceae": {
       "name": "Hymenophyllaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Hymenophyllaceae",
+        "text": "Familia de helechos de frondes generalmente muy finas y translúcidas. Sus soros suelen situarse cerca del margen de la fronde y están protegidos por una envoltura.",
+        "contrast": "La envoltura del soro puede ser tubular o estar formada por dos valvas; muchas especies viven en ambientes muy húmedos.",
+        "source": "https://www.asturnatura.com/familia/hymenophyllaceae"
+      }
     },
     "family:Hypericaceae": {
       "name": "Hypericaceae",
@@ -2701,7 +2731,13 @@
     },
     "family:Loliginidae": {
       "name": "Loliginidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Loliginidae",
+        "text": "Familia de cefalópodos que incluye muchos calamares costeros. Su cuerpo es alargado, con aletas en el manto y una concha interna fina llamada pluma.",
+        "contrast": "La pluma del calamar es delgada y flexible, mientras la jibia de una sepia es calcificada; la forma de las aletas varía entre especies.",
+        "source": "https://www.asturnatura.com/familia/loliginidae"
+      }
     },
     "family:Lomentariaceae": {
       "name": "Lomentariaceae",
@@ -2777,6 +2813,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Lycopodiaceae",
+        "text": "Familia de licopodios, plantas vasculares perennes con hojas pequeñas de un solo nervio y reproducción mediante esporas. Sus esporangios se sitúan asociados a hojas fértiles.",
+        "contrast": "En algunos géneros las hojas fértiles forman estróbilos visibles; los licopodios pertenecen a un linaje distinto del de los helechos.",
+        "source": "https://www.asturnatura.com/familia/lycopodiaceae"
       }
     },
     "family:Lycosidae": {
@@ -2998,7 +3040,13 @@
     },
     "family:Muricidae": {
       "name": "Muricidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Muricidae",
+        "text": "Familia de gasterópodos marinos que incluye múrices y cañaíllas. Muchas especies tienen concha espiralada con relieves y una abertura prolongada en un canal sifonal.",
+        "contrast": "Las costillas y espinas son muy variables: algunas conchas son más ornamentadas que otras. El canal sifonal también cambia de longitud.",
+        "source": "https://www.asturnatura.com/familia/muricidae"
+      }
     },
     "family:Muridae": {
       "name": "Muridae",
@@ -3277,7 +3325,13 @@
     },
     "family:Ophioglossaceae": {
       "name": "Ophioglossaceae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Ophioglossaceae",
+        "text": "Familia de helechos terrestres con rizomas que incluye lenguas de serpiente y botriquios. Sus frondes pueden diferenciar una parte estéril y otra que porta los esporangios.",
+        "contrast": "La porción fértil puede tener forma de espiga en Ophioglossum o estar ramificada en Botrychium; sus esporangios no presentan el anillo típico de muchos otros helechos.",
+        "source": "https://www.asturnatura.com/familia/ophioglossaceae"
+      }
     },
     "family:Ophiotomidae": {
       "name": "Ophiotomidae",
@@ -3344,6 +3398,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Osmundaceae",
+        "text": "Familia de helechos con rizomas y frondes que pueden ser grandes. Sus esporangios se encuentran sobre partes fértiles de la fronde y no forman los soros típicos de muchos otros helechos.",
+        "contrast": "En Osmunda regalis la parte fértil de algunas frondes forma una estructura ramificada; la disposición de las partes fértiles varía dentro de la familia.",
+        "source": "https://www.asturnatura.com/clase/filicopsida"
       }
     },
     "family:Ostreidae": {
@@ -3502,7 +3562,13 @@
     },
     "family:Patellidae": {
       "name": "Patellidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Patellidae",
+        "text": "Familia de gasterópodos marinos que incluye lapas con concha no enrollada, generalmente cónica. Se adhieren al sustrato con un pie muscular amplio.",
+        "contrast": "La altura, el contorno y las costillas de la concha varían entre especies; existen otros gasterópodos con forma de lapa que pertenecen a familias diferentes.",
+        "source": "https://www.asturnatura.com/familia/patellidae"
+      }
     },
     "family:Pectinidae": {
       "name": "Pectinidae",
@@ -3890,6 +3956,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Polypodiaceae",
+        "text": "Familia de helechos perennes con rizomas y frondes. En muchos de sus miembros los esporangios aparecen en soros en el envés y carecen de indusio.",
+        "contrast": "Los polipodios suelen mostrar soros redondeados y desnudos; su posición y la forma de la fronde varían en el conjunto de la familia.",
+        "source": "https://www.asturnatura.com/familia/polypodiaceae"
       }
     },
     "family:Polyporaceae": {
@@ -4032,6 +4104,12 @@
           }
         ],
         "reviewedAt": "2026-10-25"
+      },
+      "guide": {
+        "name": "Pteridaceae",
+        "text": "Familia diversa de helechos que incluye Adiantum y Pteris. Tienen frondes de formas variadas y producen esporas en esporangios agrupados o distribuidos sobre la lámina.",
+        "contrast": "En Adiantum y Pteris el borde de la fronde puede doblarse y proteger los esporangios como un falso indusio; este carácter no debe atribuirse sin más a toda la familia.",
+        "source": "https://www.asturnatura.com/orden/polypodiales"
       }
     },
     "family:Pteriidae": {
@@ -4473,7 +4551,13 @@
     },
     "family:Sepiidae": {
       "name": "Sepiidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Sepiidae",
+        "text": "Familia de cefalópodos que incluye las sepias. Tienen cuerpo aplanado, aletas laterales y una concha interna calcificada conocida como sepión o jibia.",
+        "contrast": "El sepión es una estructura interna, no la concha externa de un bivalvo. Las sepias también presentan brazos y tentáculos alrededor de la boca.",
+        "source": "https://www.asturnatura.com/familia/sepiidae"
+      }
     },
     "family:Sepiolidae": {
       "name": "Sepiolidae",
@@ -5011,7 +5095,13 @@
     },
     "family:Trochidae": {
       "name": "Trochidae",
-      "rank": "family"
+      "rank": "family",
+      "guide": {
+        "name": "Trochidae",
+        "text": "Familia de gasterópodos marinos con concha generalmente cónica o piramidal y enrollada en espiral. Poseen opérculo y, en muchas especies, tentáculos a los lados del pie.",
+        "contrast": "La concha de tipo cónico aparece también en otras familias, por lo que conviene observar la abertura, el opérculo y la anatomía para identificarlos.",
+        "source": "https://www.asturnatura.com/familia/trochidae"
+      }
     },
     "family:Troglodytidae": {
       "name": "Troglodytidae",
