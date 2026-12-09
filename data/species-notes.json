@@ -10337,7 +10337,7 @@
           "Localizar las espinas genales en el cefalón y la espina terminal del pigidio.",
           "En el pigidio, comparar los anillos del eje y los surcos laterales con ejemplares determinados. Estos rasgos se comparten con especies próximas."
         ],
-        "etymology": "El Muséum national d’Histoire naturelle atribuye la combinación original Phacops socialis a Barrande. El epíteto latino socialis significa social o asociado. Quedan pendientes el cotejo directo de la publicación de 1846, la motivación del epíteto y la explicación original de Dalmanitina.",
+        "etymology": "Barrande publicó la especie como Phacops socialis en 1846. El epíteto latino socialis significa social o asociado. En la descripción original no explica su elección; la explicación original del nombre Dalmanitina queda pendiente.",
         "sources": [
           {
             "url": "https://trilobite.treatise.geolex.org/displayInfo.php?genera=Dalmanitina",
@@ -10354,6 +10354,10 @@
           {
             "url": "https://science.mnhn.fr/taxon/species/dalmanitina/socialis",
             "title": "Muséum national d’Histoire naturelle · combinación original y revisión taxonómica"
+          },
+          {
+            "url": "https://archive.org/details/noticeprlimina00barr/page/25/mode/1up",
+            "title": "Barrande (1846), Notice préliminaire, página 25: descripción original de Phacops socialis"
           }
         ],
         "reviewedAt": "2026-11-08",
