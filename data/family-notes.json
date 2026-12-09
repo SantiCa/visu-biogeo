@@ -1180,12 +1180,12 @@
       "name": "Caryophyllaceae",
       "rank": "family",
       "note": {
-        "etymology": "Deriva del nombre genérico Caryophyllus, con la terminación -aceae de familia. El origen lingüístico más remoto del género queda pendiente cuando no hay una referencia contrastada.",
+        "etymology": "Caryophyllaceae es un nombre conservado formado sobre Caryophyllus Mill. non L., un nombre genérico ilegítimo. El origen lingüístico más remoto queda pendiente de contraste.",
         "typeGenus": "Caryophyllus",
         "sources": [
           {
-            "url": "https://iapt-taxon.org/melbourne/main.php?page=art18",
-            "title": "Formación de nombres de familia: código botánico"
+            "url": "https://www.iapt-taxon.org/nomen/pages/main/art_18.html",
+            "title": "Código internacional de nomenclatura, artículo 18, ejemplo 6"
           }
         ],
         "reviewedAt": "2026-10-25"
